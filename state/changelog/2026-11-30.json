@@ -1,0 +1,96 @@
+{
+ "date": "2026-11-30",
+ "title": "Daily drift",
+ "totals": "203 students, 13 teachers, 31 sections, 252 contacts in 123 families",
+ "expected_events": {
+  "sections.created": 1,
+  "sections.updated": 11,
+  "users.created": 6,
+  "users.deleted": 4,
+  "users.updated": 6
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Melanie Davidson (598447, grade 8, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Olivia Hernandez (675384, grade 5, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_enrolled",
+   "summary": "Enrolled Leonardo Garcia (621262, grade 4), sibling of Alexa",
+   "expected_events": [
+    "users.created",
+    "users.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Aubrey Hernandez (347141, grade 2); guardians: Danielle Hernandez, Thomas Hernandez, Lindsey Hernandez",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_hired",
+   "summary": "Hired Araceli Cervantes (86430) as Math Intervention Teacher at ES01 with a new Math Intervention group of 7 grade 5 students",
+   "expected_events": [
+    "users.created",
+    "sections.created"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Sakura Choi: IEP started",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Jackson Cortez: IEP started",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Huang family moved from 8452 Mission Cir to 3350 Mission Ct, 95401",
+   "expected_events": [
+    "users.updated",
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "preferred_name",
+   "summary": "Jacob Nelson no longer goes by Jake",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b09830d66178e332914fe01",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 15,
+  "users.created": 8,
+  "users.deleted": 3,
+  "users.updated": 4
+ },
+ "total": 31,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Olivia Gomez",
+  "users.updated": "Chelsea Nelson",
+  "sections.updated": "Homeroom - Short - HR",
+  "users.deleted": "Oliver Lane"
+ }
+}
