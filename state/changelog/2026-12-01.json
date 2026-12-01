@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-01",
+ "title": "Daily drift",
+ "totals": "202 students, 12 teachers, 31 sections, 252 contacts in 124 families",
+ "expected_events": {
+  "sections.updated": 11,
+  "users.created": 2,
+  "users.deleted": 4,
+  "users.updated": 3
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Noah Powell (484255, grade 7, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Oliver Huang (613700, grade Kindergarten, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Diego Avila (401071, grade 3); guardians: Erika Avila",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_departed",
+   "summary": "Charles Page (Grade 3 Teacher, ES01) left; Paula Carter covers their sections until the position is filled",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Nova Daniel: IEP started",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "emergency_contact_removed",
+   "summary": "Removed emergency contact Robert Harris from the Velasquez family",
+   "expected_events": [
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Angel Nichols: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Ortiz family moved from 3032 Walnut Ln to 8543 Pine Dr, 95401",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

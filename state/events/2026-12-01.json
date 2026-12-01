@@ -1,0 +1,23 @@
+{
+ "baseline": false,
+ "last_event_id": "6b0d771d1b2d62150074a21f",
+ "counts": {
+  "courses.created": 1,
+  "districts.updated": 1,
+  "sections.created": 1,
+  "sections.updated": 11,
+  "users.created": 6,
+  "users.deleted": 4,
+  "users.updated": 6
+ },
+ "total": 30,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Leonardo Garcia",
+  "users.updated": "Ava Huang",
+  "courses.created": "Math Intervention",
+  "sections.created": "Math Intervention - Cervantes - 4",
+  "sections.updated": "Homeroom - Mcmahon - HR",
+  "users.deleted": "Olivia Hernandez"
+ }
+}

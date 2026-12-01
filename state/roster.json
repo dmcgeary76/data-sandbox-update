@@ -1,6 +1,6 @@
 {
  "counters": {
-  "household": 130,
+  "household": 131,
   "intervention:ES01": 2
  },
  "households": {
@@ -2521,16 +2521,6 @@
      "phone_type": "Home",
      "relationship": "Parent",
      "type": "Parent/Guardian"
-    },
-    {
-     "email": "robertharris84@example.net",
-     "first": "Robert",
-     "id": "C277561",
-     "last": "Harris",
-     "phone": "5305550147",
-     "phone_type": "Cell",
-     "relationship": "Grandparent",
-     "type": "Emergency"
     }
    ],
    "home_language": "English",
@@ -3142,9 +3132,9 @@
    "home_language": "English",
    "id": "H00099",
    "state": "CA",
-   "street": "3032 Walnut Ln",
+   "street": "8543 Pine Dr",
    "surname": "Ortiz",
-   "zip": "95407"
+   "zip": "95401"
   },
   "H00100": {
    "city": "Cedar Valley",
@@ -3999,10 +3989,32 @@
    "street": "9772 Sycamore Pl",
    "surname": "Hernandez",
    "zip": "95407"
+  },
+  "H00131": {
+   "city": "Cedar Valley",
+   "group": "hispanic",
+   "guardians": [
+    {
+     "email": "erika.avila@example.com",
+     "first": "Erika",
+     "id": "C776554",
+     "last": "Avila",
+     "phone": "7075550182",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "English",
+   "id": "H00131",
+   "state": "CA",
+   "street": "5491 Alameda Ct",
+   "surname": "Avila",
+   "zip": "95403"
   }
  },
- "last_drift_date": "2026-11-30",
- "last_upload_at": "2026-11-30T13:02:20+00:00",
+ "last_drift_date": "2026-12-01",
+ "last_upload_at": "2026-12-01T13:02:20+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4103,10 +4115,11 @@
     "361607",
     "677298",
     "477794",
-    "363923"
+    "363923",
+    "401071"
    ],
    "subject": "Homeroom/advisory",
-   "teacher_id": "73420"
+   "teacher_id": "76987"
   },
   "ES01-HR-4": {
    "course_code": "HR",
@@ -4195,7 +4208,6 @@
     "518030",
     "397460",
     "623455",
-    "613700",
     "577899",
     "429632",
     "385868",
@@ -4309,10 +4321,11 @@
     "361607",
     "677298",
     "477794",
-    "363923"
+    "363923",
+    "401071"
    ],
    "subject": "Math",
-   "teacher_id": "73420"
+   "teacher_id": "76987"
   },
   "ES01-MATH-4": {
    "course_code": "MATH",
@@ -4401,7 +4414,6 @@
     "518030",
     "397460",
     "623455",
-    "613700",
     "577899",
     "429632",
     "385868",
@@ -4484,7 +4496,6 @@
     "517806",
     "624860",
     "608480",
-    "484255",
     "488688",
     "382989",
     "496203",
@@ -4592,7 +4603,6 @@
     "624860",
     "608480",
     "657940",
-    "484255",
     "483160",
     "488688",
     "605567",
@@ -4724,7 +4734,6 @@
     "624860",
     "608480",
     "657940",
-    "484255",
     "483160",
     "488688",
     "605567",
@@ -4944,7 +4953,6 @@
     "624860",
     "608480",
     "657940",
-    "484255",
     "483160",
     "488688",
     "605567",
@@ -5076,7 +5084,6 @@
     "624860",
     "608480",
     "657940",
-    "484255",
     "483160",
     "488688",
     "605567",
@@ -6379,6 +6386,28 @@
    "school_id": "ES01",
    "state_id": "5127933530"
   },
+  "401071": {
+   "created_on": "2026-12-01",
+   "dob": "2018-04-25",
+   "ell": "N",
+   "email": "davila071@students.cedarvalleyusd.example",
+   "first": "Diego",
+   "frl": "F",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "3",
+   "hispanic": "Y",
+   "household_id": "H00131",
+   "id": "401071",
+   "iep": "N",
+   "last": "Avila",
+   "middle": "",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "6224426793"
+  },
   "401628": {
    "created_on": "2026-11-18",
    "dob": "2016-01-04",
@@ -6671,7 +6700,7 @@
    "ell": "N",
    "email": "anichols632@students.cedarvalleyusd.example",
    "first": "Angel",
-   "frl": "R",
+   "frl": "F",
    "gender": "M",
    "gifted": "N",
    "grade": "Kindergarten",
@@ -6788,7 +6817,7 @@
    "hispanic": "N",
    "household_id": "H00096",
    "id": "435935",
-   "iep": "N",
+   "iep": "Y",
    "last": "Daniel",
    "middle": "S",
    "preferred_first": "",
@@ -7170,28 +7199,6 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "4696629635"
-  },
-  "484255": {
-   "created_on": "2026-11-18",
-   "dob": "2014-01-04",
-   "ell": "N",
-   "email": "npowell255@students.cedarvalleyusd.example",
-   "first": "Noah",
-   "frl": "N",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "7",
-   "hispanic": "Y",
-   "household_id": "H00017",
-   "id": "484255",
-   "iep": "N",
-   "last": "Powell",
-   "middle": "J",
-   "preferred_first": "",
-   "race": "M",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "1427440992"
   },
   "488688": {
    "created_on": "2026-11-18",
@@ -8557,28 +8564,6 @@
    "school_id": "ES01",
    "state_id": "3024941504"
   },
-  "613700": {
-   "created_on": "2026-11-18",
-   "dob": "2021-03-16",
-   "ell": "N",
-   "email": "ohuang700@students.cedarvalleyusd.example",
-   "first": "Oliver",
-   "frl": "F",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "Kindergarten",
-   "hispanic": "N",
-   "household_id": "H00067",
-   "id": "613700",
-   "iep": "N",
-   "last": "Huang",
-   "middle": "",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "ES01",
-   "state_id": "8640738050"
-  },
   "614012": {
    "created_on": "2026-11-18",
    "dob": "2014-06-07",
@@ -9615,18 +9600,6 @@
   }
  },
  "teachers": {
-  "73420": {
-   "created_on": "2026-11-18",
-   "email": "charles.page@cedarvalleyusd.example",
-   "first": "Charles",
-   "id": "73420",
-   "last": "Page",
-   "middle": "",
-   "role_key": "ES01:homeroom:3",
-   "school_id": "ES01",
-   "state_id": "15172211",
-   "title": "Grade 3 Teacher"
-  },
   "76987": {
    "created_on": "2026-11-18",
    "email": "paula.carter@cedarvalleyusd.example",
@@ -9832,6 +9805,7 @@
   "390045",
   "396604",
   "397460",
+  "401071",
   "401628",
   "401910",
   "403094",
@@ -10198,6 +10172,7 @@
   "C762948",
   "C764131",
   "C774717",
+  "C776554",
   "C783006",
   "C783382",
   "C783997",
@@ -10274,5 +10249,7 @@
   "C997095",
   "C997906"
  ],
- "vacancies": []
+ "vacancies": [
+  "ES01:homeroom:3"
+ ]
 }
