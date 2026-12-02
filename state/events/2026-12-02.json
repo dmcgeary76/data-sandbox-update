@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b0ec9093f901f068531530d",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 9,
+  "users.created": 2,
+  "users.deleted": 4,
+  "users.updated": 5
+ },
+ "total": 21,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Diego Avila",
+  "users.updated": "Liam Ortiz",
+  "sections.updated": "Homeroom - Carter - HR",
+  "users.deleted": "Oliver Huang"
+ }
+}

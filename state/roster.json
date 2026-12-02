@@ -1,6 +1,6 @@
 {
  "counters": {
-  "household": 131,
+  "household": 132,
   "intervention:ES01": 2
  },
  "households": {
@@ -3173,7 +3173,7 @@
      "type": "Parent/Guardian"
     },
     {
-     "email": "davidleach64@example.com",
+     "email": "david.leach@example.com",
      "first": "David",
      "id": "C783997",
      "last": "Leach",
@@ -4011,10 +4011,32 @@
    "street": "5491 Alameda Ct",
    "surname": "Avila",
    "zip": "95403"
+  },
+  "H00132": {
+   "city": "Cedar Valley",
+   "group": "white",
+   "guardians": [
+    {
+     "email": "daniel.levine@example.org",
+     "first": "Daniel",
+     "id": "C425016",
+     "last": "Levine",
+     "phone": "5305550129",
+     "phone_type": "Cell",
+     "relationship": "Grandparent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "English",
+   "id": "H00132",
+   "state": "CA",
+   "street": "8380 Madrone St",
+   "surname": "Rodriguez",
+   "zip": "95401"
   }
  },
- "last_drift_date": "2026-12-01",
- "last_upload_at": "2026-12-01T13:02:20+00:00",
+ "last_drift_date": "2026-12-02",
+ "last_upload_at": "2026-12-02T13:02:30+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4045,7 +4067,8 @@
     "547940",
     "454603",
     "687825",
-    "416349"
+    "416349",
+    "514707"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "80473"
@@ -4119,7 +4142,7 @@
     "401071"
    ],
    "subject": "Homeroom/advisory",
-   "teacher_id": "76987"
+   "teacher_id": "73371"
   },
   "ES01-HR-4": {
    "course_code": "HR",
@@ -4251,7 +4274,8 @@
     "547940",
     "454603",
     "687825",
-    "416349"
+    "416349",
+    "514707"
    ],
    "subject": "Math",
    "teacher_id": "80473"
@@ -4325,7 +4349,7 @@
     "401071"
    ],
    "subject": "Math",
-   "teacher_id": "76987"
+   "teacher_id": "73371"
   },
   "ES01-MATH-4": {
    "course_code": "MATH",
@@ -7257,7 +7281,7 @@
    "hispanic": "N",
    "household_id": "H00076",
    "id": "490327",
-   "iep": "Y",
+   "iep": "N",
    "last": "Nichols",
    "middle": "",
    "preferred_first": "",
@@ -7595,6 +7619,28 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "6827112303"
+  },
+  "514707": {
+   "created_on": "2026-12-02",
+   "dob": "2019-12-10",
+   "ell": "N",
+   "email": "crodriguez707@students.cedarvalleyusd.example",
+   "first": "Charlotte",
+   "frl": "F",
+   "gender": "F",
+   "gifted": "N",
+   "grade": "1",
+   "hispanic": "N",
+   "household_id": "H00132",
+   "id": "514707",
+   "iep": "N",
+   "last": "Rodriguez",
+   "middle": "",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "1047260661"
   },
   "517806": {
    "created_on": "2026-11-18",
@@ -9600,6 +9646,18 @@
   }
  },
  "teachers": {
+  "73371": {
+   "created_on": "2026-12-02",
+   "email": "marissa.fernandez@cedarvalleyusd.example",
+   "first": "Marissa",
+   "id": "73371",
+   "last": "Fernandez",
+   "middle": "P",
+   "role_key": "ES01:homeroom:3",
+   "school_id": "ES01",
+   "state_id": "91391046",
+   "title": "Grade 3 Teacher"
+  },
   "76987": {
    "created_on": "2026-11-18",
    "email": "paula.carter@cedarvalleyusd.example",
@@ -9722,7 +9780,7 @@
   },
   "88347": {
    "created_on": "2026-11-18",
-   "email": "melanie.allen@cedarvalleyusd.example",
+   "email": "mallen@cedarvalleyusd.example",
    "first": "Melanie",
    "id": "88347",
    "last": "Allen",
@@ -9865,6 +9923,7 @@
   "511272",
   "513163",
   "513493",
+  "514707",
   "517806",
   "518030",
   "518514",
@@ -9963,6 +10022,7 @@
   "697538",
   "698802",
   "73079",
+  "73371",
   "73420",
   "76987",
   "77212",
@@ -10073,6 +10133,7 @@
   "C412229",
   "C412662",
   "C417627",
+  "C425016",
   "C427018",
   "C430120",
   "C431069",
@@ -10249,7 +10310,5 @@
   "C997095",
   "C997906"
  ],
- "vacancies": [
-  "ES01:homeroom:3"
- ]
+ "vacancies": []
 }
