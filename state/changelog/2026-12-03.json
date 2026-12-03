@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-03",
+ "title": "Daily drift",
+ "totals": "205 students, 13 teachers, 31 sections, 258 contacts in 127 families",
+ "expected_events": {
+  "sections.updated": 14,
+  "users.created": 8,
+  "users.deleted": 1,
+  "users.updated": 3
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Emily Rivera (550202, grade 3, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Noah Nguyen (609008, grade 6), Hudson Nguyen (661600, grade 5); guardians: Maricel Nguyen, Eric Nguyen, Paolo Nguyen",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Willow Fisher (555381, grade 8); guardians: Matthew Fisher, Rebekah Fisher",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Eva Wilson: IEP started",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Pierce family moved from 3989 Oak Ave to 6005 Sycamore Dr, 95401",
+   "expected_events": [
+    "users.updated",
+    "users.updated"
+   ]
+  }
+ ]
+}

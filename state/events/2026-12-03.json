@@ -1,0 +1,17 @@
+{
+ "baseline": false,
+ "last_event_id": "6b1019e448f5dcd0bd47dfae",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 4,
+  "users.created": 3,
+  "users.updated": 2
+ },
+ "total": 10,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Charlotte Rodriguez",
+  "users.updated": "Melanie Allen",
+  "sections.updated": "Homeroom - Nguyen - HR"
+ }
+}
