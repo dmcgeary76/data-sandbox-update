@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b116c87263a68b556e4a849",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 14,
+  "users.created": 8,
+  "users.deleted": 1,
+  "users.updated": 4
+ },
+ "total": 28,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Hudson Nguyen",
+  "users.updated": "Emma Pierce",
+  "sections.updated": "Homeroom - Fernandez - HR",
+  "users.deleted": "Emily Rivera"
+ }
+}

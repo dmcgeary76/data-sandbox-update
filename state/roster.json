@@ -4109,8 +4109,8 @@
    "zip": "95407"
   }
  },
- "last_drift_date": "2026-12-03",
- "last_upload_at": "2026-12-03T13:02:35+00:00",
+ "last_drift_date": "2026-12-04",
+ "last_upload_at": "2026-12-04T13:02:20+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4212,7 +4212,8 @@
     "677298",
     "477794",
     "363923",
-    "401071"
+    "401071",
+    "471659"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "73371"
@@ -4419,7 +4420,8 @@
     "677298",
     "477794",
     "363923",
-    "401071"
+    "401071",
+    "471659"
    ],
    "subject": "Math",
    "teacher_id": "73371"
@@ -4526,28 +4528,6 @@
    ],
    "subject": "Math",
    "teacher_id": "87054"
-  },
-  "ES01-MINT2": {
-   "course_code": "MINT",
-   "course_name": "Math Intervention",
-   "course_number": "ES01-MINT2",
-   "created_on": "2026-11-30",
-   "grade": "5",
-   "id": "ES01-MINT2",
-   "period": "4",
-   "role_key": "ES01:intervention:2",
-   "school_id": "ES01",
-   "student_ids": [
-    "318632",
-    "401910",
-    "436648",
-    "498243",
-    "526366",
-    "657534",
-    "669401"
-   ],
-   "subject": "Interventions/online learning",
-   "teacher_id": "86430"
   },
   "MS01-ART-6": {
    "course_code": "ART",
@@ -4666,7 +4646,6 @@
     "501674",
     "513493",
     "376695",
-    "347337",
     "373111",
     "639194",
     "323689",
@@ -4799,7 +4778,6 @@
     "501674",
     "513493",
     "376695",
-    "347337",
     "373111",
     "639194",
     "323689",
@@ -4922,7 +4900,6 @@
     "355957",
     "483508",
     "513493",
-    "347337",
     "373111",
     "323689",
     "426976",
@@ -5022,7 +4999,6 @@
     "501674",
     "513493",
     "376695",
-    "347337",
     "373111",
     "639194",
     "323689",
@@ -5155,7 +5131,6 @@
     "501674",
     "513493",
     "376695",
-    "347337",
     "373111",
     "639194",
     "323689",
@@ -5322,7 +5297,7 @@
    "iep": "N",
    "last": "Brown",
    "middle": "J",
-   "preferred_first": "Gabe",
+   "preferred_first": "",
    "race": "W",
    "s504": "N",
    "school_id": "MS01",
@@ -5811,28 +5786,6 @@
    "s504": "N",
    "school_id": "ES01",
    "state_id": "2806558293"
-  },
-  "347337": {
-   "created_on": "2026-11-18",
-   "dob": "2015-02-01",
-   "ell": "N",
-   "email": "opham337@students.cedarvalleyusd.example",
-   "first": "Olivia",
-   "frl": "N",
-   "gender": "F",
-   "gifted": "N",
-   "grade": "6",
-   "hispanic": "N",
-   "household_id": "H00058",
-   "id": "347337",
-   "iep": "N",
-   "last": "Pham",
-   "middle": "A",
-   "preferred_first": "",
-   "race": "B",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "6974120874"
   },
   "352586": {
    "created_on": "2026-11-18",
@@ -7060,7 +7013,7 @@
    "iep": "N",
    "last": "Perry",
    "middle": "William",
-   "preferred_first": "",
+   "preferred_first": "Danny",
    "race": "W",
    "s504": "N",
    "school_id": "ES01",
@@ -7197,6 +7150,28 @@
    "s504": "N",
    "school_id": "ES01",
    "state_id": "1025917876"
+  },
+  "471659": {
+   "created_on": "2026-12-04",
+   "dob": "2017-09-23",
+   "ell": "N",
+   "email": "csalazar659@students.cedarvalleyusd.example",
+   "first": "Christopher",
+   "frl": "F",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "3",
+   "hispanic": "Y",
+   "household_id": "H00103",
+   "id": "471659",
+   "iep": "N",
+   "last": "Salazar",
+   "middle": "",
+   "preferred_first": "Chris",
+   "race": "W",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "4149967071"
   },
   "472871": {
    "created_on": "2026-11-18",
@@ -8798,7 +8773,7 @@
    "iep": "N",
    "last": "Garcia",
    "middle": "",
-   "preferred_first": "",
+   "preferred_first": "Leo",
    "race": "I",
    "s504": "N",
    "school_id": "ES01",
@@ -9882,18 +9857,6 @@
    "state_id": "29487998",
    "title": "Science Teacher"
   },
-  "86430": {
-   "created_on": "2026-11-30",
-   "email": "araceli.cervantes@cedarvalleyusd.example",
-   "first": "Araceli",
-   "id": "86430",
-   "last": "Cervantes",
-   "middle": "G",
-   "role_key": "ES01:intervention:2",
-   "school_id": "ES01",
-   "state_id": "29981656",
-   "title": "Math Intervention Teacher"
-  },
   "87054": {
    "created_on": "2026-11-18",
    "email": "cynthia.contreras@cedarvalleyusd.example",
@@ -10027,6 +9990,7 @@
   "468785",
   "470920",
   "471522",
+  "471659",
   "472871",
   "473307",
   "477794",

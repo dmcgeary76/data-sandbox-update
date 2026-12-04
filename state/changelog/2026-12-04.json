@@ -1,0 +1,65 @@
+{
+ "date": "2026-12-04",
+ "title": "Daily drift",
+ "totals": "205 students, 12 teachers, 30 sections, 258 contacts in 127 families",
+ "expected_events": {
+  "sections.deleted": 1,
+  "sections.updated": 7,
+  "users.created": 1,
+  "users.deleted": 2,
+  "users.updated": 4
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Olivia Pham (347337, grade 6, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_enrolled",
+   "summary": "Enrolled Christopher Salazar (471659, grade 3), sibling of Allison",
+   "expected_events": [
+    "users.created",
+    "users.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_departed",
+   "summary": "Araceli Cervantes (Math Intervention Teacher, ES01) left; their intervention section was closed",
+   "expected_events": [
+    "users.deleted",
+    "sections.deleted"
+   ]
+  },
+  {
+   "kind": "preferred_name",
+   "summary": "Daniel Perry now goes by Danny",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "preferred_name",
+   "summary": "Gabriel Brown no longer goes by Gabe",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "preferred_name",
+   "summary": "Leonardo Garcia now goes by Leo",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}
