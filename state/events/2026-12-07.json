@@ -1,0 +1,23 @@
+{
+ "baseline": false,
+ "last_event_id": "6b12bda12b438829208ad730",
+ "counts": {
+  "courses.deleted": 1,
+  "districts.updated": 1,
+  "sections.deleted": 1,
+  "sections.updated": 7,
+  "users.created": 1,
+  "users.deleted": 2,
+  "users.updated": 4
+ },
+ "total": 17,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Christopher Salazar",
+  "users.updated": "Ramon Salazar",
+  "sections.updated": "Homeroom - Fernandez - HR",
+  "sections.deleted": "Math Intervention - Cervantes - 4",
+  "courses.deleted": "Math Intervention",
+  "users.deleted": "Olivia Pham"
+ }
+}

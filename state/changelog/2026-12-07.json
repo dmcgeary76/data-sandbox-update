@@ -1,0 +1,59 @@
+{
+ "date": "2026-12-07",
+ "title": "Daily drift",
+ "totals": "204 students, 12 teachers, 30 sections, 261 contacts in 128 families",
+ "expected_events": {
+  "sections.updated": 9,
+  "users.created": 4,
+  "users.deleted": 2,
+  "users.updated": 1
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Carlos Hernandez (468785, grade 4, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Mason Mendoza (657940, grade 7, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Emiliano Ortiz (336989, grade 1); guardians: Maria Ortiz, Matthew Ortiz",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_added",
+   "summary": "Added aunt/uncle Brett Collins as an emergency contact for the Curtis family",
+   "expected_events": [
+    "users.created"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Gabriela Chavez: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

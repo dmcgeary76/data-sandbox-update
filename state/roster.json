@@ -1,6 +1,6 @@
 {
  "counters": {
-  "household": 134,
+  "household": 135,
   "intervention:ES01": 2
  },
  "households": {
@@ -3277,6 +3277,16 @@
      "phone_type": "Cell",
      "relationship": "Aunt/Uncle",
      "type": "Parent/Guardian"
+    },
+    {
+     "email": "brettcollins14@example.net",
+     "first": "Brett",
+     "id": "C950062",
+     "last": "Collins",
+     "phone": "7075550116",
+     "phone_type": "Cell",
+     "relationship": "Aunt/Uncle",
+     "type": "Emergency"
     }
    ],
    "home_language": "English",
@@ -4107,10 +4117,42 @@
    "street": "4571 Brookwood Pl",
    "surname": "Fisher",
    "zip": "95407"
+  },
+  "H00135": {
+   "city": "Cedar Valley",
+   "group": "hispanic",
+   "guardians": [
+    {
+     "email": "mariaortiz73@example.com",
+     "first": "Maria",
+     "id": "C951831",
+     "last": "Ortiz",
+     "phone": "9165550171",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "matthewortiz68@example.net",
+     "first": "Matthew",
+     "id": "C134544",
+     "last": "Ortiz",
+     "phone": "7075550136",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "English",
+   "id": "H00135",
+   "state": "CA",
+   "street": "7072 Alameda St",
+   "surname": "Ortiz",
+   "zip": "95404"
   }
  },
- "last_drift_date": "2026-12-04",
- "last_upload_at": "2026-12-04T13:02:20+00:00",
+ "last_drift_date": "2026-12-07",
+ "last_upload_at": "2026-12-07T13:02:22+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4142,7 +4184,8 @@
     "454603",
     "687825",
     "416349",
-    "514707"
+    "514707",
+    "336989"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "80473"
@@ -4238,7 +4281,6 @@
     "523427",
     "382833",
     "383296",
-    "468785",
     "425596",
     "636795",
     "448743",
@@ -4350,7 +4392,8 @@
     "454603",
     "687825",
     "416349",
-    "514707"
+    "514707",
+    "336989"
    ],
    "subject": "Math",
    "teacher_id": "80473"
@@ -4446,7 +4489,6 @@
     "523427",
     "382833",
     "383296",
-    "468785",
     "425596",
     "636795",
     "448743",
@@ -4680,7 +4722,6 @@
     "545428",
     "624860",
     "608480",
-    "657940",
     "483160",
     "488688",
     "605567",
@@ -4812,7 +4853,6 @@
     "545428",
     "624860",
     "608480",
-    "657940",
     "483160",
     "488688",
     "605567",
@@ -4925,7 +4965,6 @@
     "698802",
     "403491",
     "545428",
-    "657940",
     "483160",
     "605567",
     "567752",
@@ -5033,7 +5072,6 @@
     "545428",
     "624860",
     "608480",
-    "657940",
     "483160",
     "488688",
     "605567",
@@ -5165,7 +5203,6 @@
     "545428",
     "624860",
     "608480",
-    "657940",
     "483160",
     "488688",
     "605567",
@@ -5485,7 +5522,7 @@
    "ell": "N",
    "email": "gchavez406@students.cedarvalleyusd.example",
    "first": "Gabriela",
-   "frl": "N",
+   "frl": "R",
    "gender": "F",
    "gifted": "N",
    "grade": "8",
@@ -5676,6 +5713,28 @@
    "s504": "N",
    "school_id": "ES01",
    "state_id": "4680932254"
+  },
+  "336989": {
+   "created_on": "2026-12-07",
+   "dob": "2020-03-15",
+   "ell": "N",
+   "email": "eortiz989@students.cedarvalleyusd.example",
+   "first": "Emiliano",
+   "frl": "N",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "1",
+   "hispanic": "Y",
+   "household_id": "H00135",
+   "id": "336989",
+   "iep": "N",
+   "last": "Ortiz",
+   "middle": "",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "1535541075"
   },
   "337099": {
    "created_on": "2026-11-18",
@@ -7084,28 +7143,6 @@
    "s504": "N",
    "school_id": "ES01",
    "state_id": "7736470584"
-  },
-  "468785": {
-   "created_on": "2026-11-18",
-   "dob": "2017-03-11",
-   "ell": "N",
-   "email": "chernandez785@students.cedarvalleyusd.example",
-   "first": "Carlos",
-   "frl": "N",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "4",
-   "hispanic": "Y",
-   "household_id": "H00063",
-   "id": "468785",
-   "iep": "Y",
-   "last": "Hernandez",
-   "middle": "Alejandro",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "ES01",
-   "state_id": "9179871572"
   },
   "470920": {
    "created_on": "2026-11-18",
@@ -9263,28 +9300,6 @@
    "school_id": "ES01",
    "state_id": "3191473031"
   },
-  "657940": {
-   "created_on": "2026-11-18",
-   "dob": "2014-06-08",
-   "ell": "N",
-   "email": "mmendoza940@students.cedarvalleyusd.example",
-   "first": "Mason",
-   "frl": "N",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "7",
-   "hispanic": "N",
-   "household_id": "H00014",
-   "id": "657940",
-   "iep": "Y",
-   "last": "Mendoza",
-   "middle": "C",
-   "preferred_first": "",
-   "race": "M",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "3610503584"
-  },
   "660976": {
    "created_on": "2026-11-18",
    "dob": "2013-04-23",
@@ -9917,6 +9932,7 @@
   "330911",
   "332254",
   "335535",
+  "336989",
   "337099",
   "337376",
   "337949",
@@ -10139,6 +10155,7 @@
   "C112148",
   "C117219",
   "C119298",
+  "C134544",
   "C135625",
   "C137582",
   "C138748",
@@ -10393,6 +10410,8 @@
   "C944378",
   "C946057",
   "C947253",
+  "C950062",
+  "C951831",
   "C953712",
   "C958907",
   "C960103",
