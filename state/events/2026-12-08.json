@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b16b217b4d142b0c86ba3bd",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 9,
+  "users.created": 4,
+  "users.deleted": 2,
+  "users.updated": 5
+ },
+ "total": 21,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Emiliano Ortiz",
+  "users.updated": "Corey Stark",
+  "sections.updated": "Homeroom - Nguyen - HR",
+  "users.deleted": "Carlos Hernandez"
+ }
+}

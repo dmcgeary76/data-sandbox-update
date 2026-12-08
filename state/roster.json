@@ -1,6 +1,6 @@
 {
  "counters": {
-  "household": 135,
+  "household": 136,
   "intervention:ES01": 2
  },
  "households": {
@@ -3509,7 +3509,7 @@
      "first": "Carlos",
      "id": "C722329",
      "last": "Wu",
-     "phone": "7075550167",
+     "phone": "9165550179",
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
@@ -4149,10 +4149,42 @@
    "street": "7072 Alameda St",
    "surname": "Ortiz",
    "zip": "95404"
+  },
+  "H00136": {
+   "city": "Cedar Valley",
+   "group": "hispanic",
+   "guardians": [
+    {
+     "email": "blancaperez33@example.com",
+     "first": "Blanca",
+     "id": "C717158",
+     "last": "Perez",
+     "phone": "9165550162",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "rperez73@example.org",
+     "first": "Ramon",
+     "id": "C961940",
+     "last": "Perez",
+     "phone": "9165550185",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "English",
+   "id": "H00136",
+   "state": "CA",
+   "street": "5867 Pine Dr",
+   "surname": "Perez",
+   "zip": "95403"
   }
  },
- "last_drift_date": "2026-12-07",
- "last_upload_at": "2026-12-07T13:02:22+00:00",
+ "last_drift_date": "2026-12-08",
+ "last_upload_at": "2026-12-08T13:02:19+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4290,7 +4322,8 @@
     "535460",
     "623178",
     "330911",
-    "621262"
+    "621262",
+    "690916"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "76987"
@@ -4314,7 +4347,6 @@
     "492668",
     "401910",
     "549458",
-    "396604",
     "365842",
     "471522",
     "526366",
@@ -4498,7 +4530,8 @@
     "535460",
     "623178",
     "330911",
-    "621262"
+    "621262",
+    "690916"
    ],
    "subject": "Math",
    "teacher_id": "76987"
@@ -4522,7 +4555,6 @@
     "492668",
     "401910",
     "549458",
-    "396604",
     "365842",
     "471522",
     "526366",
@@ -4595,8 +4627,7 @@
     "652818",
     "566641",
     "463372",
-    "305038",
-    "500153"
+    "305038"
    ],
    "subject": "Arts and music",
    "teacher_id": "81376"
@@ -4946,7 +4977,8 @@
     "653776",
     "635641",
     "337376",
-    "609008"
+    "609008",
+    "500153"
    ],
    "subject": "PE and health",
    "teacher_id": "77212"
@@ -6461,28 +6493,6 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "1309664418"
-  },
-  "396604": {
-   "created_on": "2026-11-18",
-   "dob": "2015-05-25",
-   "ell": "N",
-   "email": "mwashington604@students.cedarvalleyusd.example",
-   "first": "Mateo",
-   "frl": "F",
-   "gender": "M",
-   "gifted": "Y",
-   "grade": "5",
-   "hispanic": "N",
-   "household_id": "H00056",
-   "id": "396604",
-   "iep": "N",
-   "last": "Washington",
-   "middle": "W",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "ES01",
-   "state_id": "9536271704"
   },
   "397460": {
    "created_on": "2026-11-18",
@@ -9652,6 +9662,28 @@
    "school_id": "ES01",
    "state_id": "4726548697"
   },
+  "690916": {
+   "created_on": "2026-12-08",
+   "dob": "2016-11-24",
+   "ell": "N",
+   "email": "mperez916@students.cedarvalleyusd.example",
+   "first": "Melanie",
+   "frl": "N",
+   "gender": "F",
+   "gifted": "N",
+   "grade": "4",
+   "hispanic": "Y",
+   "household_id": "H00136",
+   "id": "690916",
+   "iep": "N",
+   "last": "Perez",
+   "middle": "",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "1253169099"
+  },
   "692158": {
    "created_on": "2026-11-18",
    "dob": "2018-07-23",
@@ -10126,6 +10158,7 @@
   "679817",
   "682218",
   "687825",
+  "690916",
   "692158",
   "692278",
   "692925",
@@ -10337,6 +10370,7 @@
   "C702761",
   "C704394",
   "C711453",
+  "C717158",
   "C722329",
   "C732164",
   "C732539",
@@ -10416,6 +10450,7 @@
   "C958907",
   "C960103",
   "C961413",
+  "C961940",
   "C961966",
   "C963046",
   "C967354",

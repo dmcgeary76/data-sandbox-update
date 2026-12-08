@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-08",
+ "title": "Daily drift",
+ "totals": "204 students, 12 teachers, 30 sections, 263 contacts in 129 families",
+ "expected_events": {
+  "sections.updated": 6,
+  "users.created": 3,
+  "users.deleted": 1,
+  "users.updated": 1
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Mateo Washington (396604, grade 5, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Melanie Perez (690916, grade 4); guardians: Blanca Perez, Ramon Perez",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Carlos Wu updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "elective_switch",
+   "summary": "Chloe Howard switched from Art to Physical Education",
+   "expected_events": [
+    "sections.updated",
+    "sections.updated"
+   ]
+  }
+ ]
+}
