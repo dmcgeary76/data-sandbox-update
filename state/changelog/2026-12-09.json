@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-09",
+ "title": "Daily drift",
+ "totals": "203 students, 11 teachers, 30 sections, 263 contacts in 129 families",
+ "expected_events": {
+  "sections.updated": 15,
+  "users.created": 1,
+  "users.deleted": 3,
+  "users.updated": 4
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Victoria Jimenez (362122, grade 6, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Yuna Sharma (624860, grade 7, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_enrolled",
+   "summary": "Enrolled Liam Robles (330991, grade Kindergarten), sibling of Elizabeth",
+   "expected_events": [
+    "users.created",
+    "users.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_departed",
+   "summary": "Jessica Rodgers (Social Studies Teacher, MS01) left; Pamela King covers their sections until the position is filled",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Sanchez family moved from 8341 Elm Way to 4677 Fairview Dr, 95401",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Emily Snyder: IEP started",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Amber Leach updated their email",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

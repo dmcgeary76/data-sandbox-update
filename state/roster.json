@@ -2450,9 +2450,9 @@
    "home_language": "English",
    "id": "H00078",
    "state": "CA",
-   "street": "8341 Elm Way",
+   "street": "4677 Fairview Dr",
    "surname": "Sanchez",
-   "zip": "95403"
+   "zip": "95401"
   },
   "H00079": {
    "city": "Cedar Valley",
@@ -3163,7 +3163,7 @@
    "group": "white",
    "guardians": [
     {
-     "email": "aleach97@example.org",
+     "email": "amberleach74@example.org",
      "first": "Amber",
      "id": "C296547",
      "last": "Leach",
@@ -4183,8 +4183,8 @@
    "zip": "95403"
   }
  },
- "last_drift_date": "2026-12-08",
- "last_upload_at": "2026-12-08T13:02:19+00:00",
+ "last_drift_date": "2026-12-09",
+ "last_upload_at": "2026-12-09T13:02:20+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4390,7 +4390,8 @@
     "633520",
     "573890",
     "559939",
-    "623709"
+    "623709",
+    "330991"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "87054"
@@ -4598,7 +4599,8 @@
     "633520",
     "573890",
     "559939",
-    "623709"
+    "623709",
+    "330991"
    ],
    "subject": "Math",
    "teacher_id": "87054"
@@ -4645,7 +4647,6 @@
    "student_ids": [
     "390045",
     "517806",
-    "624860",
     "608480",
     "488688",
     "382989",
@@ -4710,7 +4711,6 @@
     "624777",
     "625476",
     "513163",
-    "362122",
     "355957",
     "638526",
     "654442",
@@ -4751,7 +4751,6 @@
     "403491",
     "517806",
     "545428",
-    "624860",
     "608480",
     "483160",
     "488688",
@@ -4841,7 +4840,6 @@
     "624777",
     "625476",
     "513163",
-    "362122",
     "355957",
     "638526",
     "654442",
@@ -4882,7 +4880,6 @@
     "403491",
     "517806",
     "545428",
-    "624860",
     "608480",
     "483160",
     "488688",
@@ -4967,7 +4964,6 @@
     "332254",
     "501057",
     "624777",
-    "362122",
     "355957",
     "483508",
     "513493",
@@ -5061,7 +5057,6 @@
     "624777",
     "625476",
     "513163",
-    "362122",
     "355957",
     "638526",
     "654442",
@@ -5102,7 +5097,6 @@
     "403491",
     "517806",
     "545428",
-    "624860",
     "608480",
     "483160",
     "488688",
@@ -5192,7 +5186,6 @@
     "624777",
     "625476",
     "513163",
-    "362122",
     "355957",
     "638526",
     "654442",
@@ -5215,7 +5208,7 @@
     "609008"
    ],
    "subject": "Social studies",
-   "teacher_id": "88431"
+   "teacher_id": "77212"
   },
   "MS01-SS-7": {
    "course_code": "SS",
@@ -5233,7 +5226,6 @@
     "403491",
     "517806",
     "545428",
-    "624860",
     "608480",
     "483160",
     "488688",
@@ -5258,7 +5250,7 @@
     "370083"
    ],
    "subject": "Social studies",
-   "teacher_id": "88431"
+   "teacher_id": "77212"
   },
   "MS01-SS-8": {
    "course_code": "SS",
@@ -5301,7 +5293,7 @@
     "555381"
    ],
    "subject": "Social studies",
-   "teacher_id": "88431"
+   "teacher_id": "77212"
   }
  },
  "seed": 20261118,
@@ -5702,6 +5694,28 @@
    "school_id": "ES01",
    "state_id": "2029460741"
   },
+  "330991": {
+   "created_on": "2026-12-09",
+   "dob": "2021-05-06",
+   "ell": "N",
+   "email": "lrobles991@students.cedarvalleyusd.example",
+   "first": "Liam",
+   "frl": "R",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "Kindergarten",
+   "hispanic": "N",
+   "household_id": "H00021",
+   "id": "330991",
+   "iep": "Y",
+   "last": "Robles",
+   "middle": "W",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "2108518480"
+  },
   "332254": {
    "created_on": "2026-11-18",
    "dob": "2014-09-19",
@@ -6031,28 +6045,6 @@
    "s504": "N",
    "school_id": "ES01",
    "state_id": "3287787151"
-  },
-  "362122": {
-   "created_on": "2026-11-18",
-   "dob": "2014-11-18",
-   "ell": "N",
-   "email": "vjimenez122@students.cedarvalleyusd.example",
-   "first": "Victoria",
-   "frl": "N",
-   "gender": "F",
-   "gifted": "N",
-   "grade": "6",
-   "hispanic": "Y",
-   "household_id": "H00020",
-   "id": "362122",
-   "iep": "N",
-   "last": "Jimenez",
-   "middle": "Sofia",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "4159678376"
   },
   "363923": {
    "created_on": "2026-11-25",
@@ -7321,7 +7313,7 @@
    "hispanic": "Y",
    "household_id": "H00049",
    "id": "483508",
-   "iep": "N",
+   "iep": "Y",
    "last": "Snyder",
    "middle": "K",
    "preferred_first": "",
@@ -8914,28 +8906,6 @@
    "school_id": "MS01",
    "state_id": "3646879088"
   },
-  "624860": {
-   "created_on": "2026-11-18",
-   "dob": "2014-03-06",
-   "ell": "N",
-   "email": "ysharma860@students.cedarvalleyusd.example",
-   "first": "Yuna",
-   "frl": "F",
-   "gender": "F",
-   "gifted": "N",
-   "grade": "7",
-   "hispanic": "N",
-   "household_id": "H00011",
-   "id": "624860",
-   "iep": "Y",
-   "last": "Sharma",
-   "middle": "",
-   "preferred_first": "",
-   "race": "A",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "6539227622"
-  },
   "625476": {
    "created_on": "2026-11-18",
    "dob": "2014-10-08",
@@ -9927,18 +9897,6 @@
    "school_id": "MS01",
    "state_id": "60533458",
    "title": "English Language Arts Teacher"
-  },
-  "88431": {
-   "created_on": "2026-11-18",
-   "email": "jessica.rodgers@cedarvalleyusd.example",
-   "first": "Jessica",
-   "id": "88431",
-   "last": "Rodgers",
-   "middle": "",
-   "role_key": "MS01:subject:SS",
-   "school_id": "MS01",
-   "state_id": "43341409",
-   "title": "Social Studies Teacher"
   }
  },
  "used_ids": [
@@ -9962,6 +9920,7 @@
   "326148",
   "327331",
   "330911",
+  "330991",
   "332254",
   "335535",
   "336989",
@@ -10464,5 +10423,7 @@
   "C997095",
   "C997906"
  ],
- "vacancies": []
+ "vacancies": [
+  "MS01:subject:SS"
+ ]
 }

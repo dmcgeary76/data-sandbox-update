@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b18038fd034989da4f69fc0",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 6,
+  "users.created": 3,
+  "users.deleted": 1,
+  "users.updated": 3
+ },
+ "total": 14,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Melanie Perez",
+  "users.updated": "Joseph Washington",
+  "sections.updated": "Homeroom - Carter - HR",
+  "users.deleted": "Mateo Washington"
+ }
+}
