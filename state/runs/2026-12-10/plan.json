@@ -1,0 +1,1387 @@
+{
+ "date": "2026-12-10",
+ "eligible_students": 200,
+ "eligible_teachers": 11,
+ "users": [
+  {
+   "id": "640110",
+   "role": "student",
+   "name": "Sofia Johnson",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "639703",
+   "role": "student",
+   "name": "Emma Pierce",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "338115",
+   "role": "student",
+   "name": "Allison Mendoza",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "390045",
+   "role": "student",
+   "name": "Sadie Olson",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "497493",
+   "role": "student",
+   "name": "David Dudley",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "679817",
+   "role": "student",
+   "name": "Emiliano Chavez",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "468648",
+   "role": "student",
+   "name": "Tuan Ng",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "388700",
+   "role": "student",
+   "name": "Emma Rivera",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "500153",
+   "role": "student",
+   "name": "Chloe Howard",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "463372",
+   "role": "student",
+   "name": "Olivia Holden",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "324582",
+   "role": "student",
+   "name": "Dulce Hernandez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "337949",
+   "role": "student",
+   "name": "Emma Mendoza",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "586391",
+   "role": "student",
+   "name": "Scarlett Lane",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "665572",
+   "role": "student",
+   "name": "Emma Rivera",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "619737",
+   "role": "student",
+   "name": "Sofia Torres",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "492668",
+   "role": "student",
+   "name": "Emma Garcia",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "483160",
+   "role": "student",
+   "name": "William Campbell",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "571963",
+   "role": "student",
+   "name": "Leonardo Ochoa",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "73371",
+   "role": "teacher",
+   "name": "Marissa Fernandez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "337376",
+   "role": "student",
+   "name": "Ethan Bryant",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "510437",
+   "role": "student",
+   "name": "Jackson Mendoza",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "501674",
+   "role": "student",
+   "name": "Liam Simmons",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "389937",
+   "role": "student",
+   "name": "Renata Gutierrez",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "382989",
+   "role": "student",
+   "name": "Logan Krueger",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "663103",
+   "role": "student",
+   "name": "Dominic Rivera",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "558182",
+   "role": "student",
+   "name": "Angel Perkins",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "560906",
+   "role": "student",
+   "name": "Alexa Duncan",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "77212",
+   "role": "teacher",
+   "name": "Pamela King",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "477794",
+   "role": "student",
+   "name": "Gabriel Carter",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "352681",
+   "role": "student",
+   "name": "Angel Wilson",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "514707",
+   "role": "student",
+   "name": "Charlotte Rodriguez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "363923",
+   "role": "student",
+   "name": "Nolan Johnson",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "534083",
+   "role": "student",
+   "name": "Elijah Lee",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "567752",
+   "role": "student",
+   "name": "Wei Choi",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "418424",
+   "role": "student",
+   "name": "Elijah Lyons",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "655791",
+   "role": "student",
+   "name": "Wyatt Mendoza",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "457492",
+   "role": "student",
+   "name": "Jacob Nelson",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "605567",
+   "role": "student",
+   "name": "Emma Santos",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "501057",
+   "role": "student",
+   "name": "Alexa Garcia",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "692925",
+   "role": "student",
+   "name": "Elizabeth Santos",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "319341",
+   "role": "student",
+   "name": "Mia Hicks",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "352586",
+   "role": "student",
+   "name": "Lucas Chan",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "380478",
+   "role": "student",
+   "name": "Sofia Schmidt",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "638902",
+   "role": "student",
+   "name": "Olivia Mendoza",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "489700",
+   "role": "student",
+   "name": "James Reddy",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "330911",
+   "role": "student",
+   "name": "Sadie Kim",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "406931",
+   "role": "student",
+   "name": "Olivia Liu",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "471522",
+   "role": "student",
+   "name": "Elizabeth Schmidt",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "566641",
+   "role": "student",
+   "name": "William Chavez",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "692158",
+   "role": "student",
+   "name": "Liam Curtis",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "568152",
+   "role": "student",
+   "name": "Daniela Garcia",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "577899",
+   "role": "student",
+   "name": "Arianna Valencia",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "413896",
+   "role": "student",
+   "name": "Samantha Hicks",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "638526",
+   "role": "student",
+   "name": "Aria Brown",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "535350",
+   "role": "student",
+   "name": "Olivia King",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "547590",
+   "role": "student",
+   "name": "Gabriel Pierce",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "307250",
+   "role": "student",
+   "name": "Paisley Perkins",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "657534",
+   "role": "student",
+   "name": "Melanie Chavez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "347141",
+   "role": "student",
+   "name": "Aubrey Hernandez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "81376",
+   "role": "teacher",
+   "name": "Danielle Snyder",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "661600",
+   "role": "student",
+   "name": "Hudson Nguyen",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "678338",
+   "role": "student",
+   "name": "Jack Rose",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "545428",
+   "role": "student",
+   "name": "Lillian Patel",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "87054",
+   "role": "teacher",
+   "name": "Cynthia Contreras",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "370760",
+   "role": "student",
+   "name": "Duc Reddy",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "585828",
+   "role": "student",
+   "name": "Samuel Velasquez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "549025",
+   "role": "student",
+   "name": "Amelia Myers",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "76987",
+   "role": "teacher",
+   "name": "Paula Carter",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "416349",
+   "role": "student",
+   "name": "Xinyi Kim",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "568931",
+   "role": "student",
+   "name": "Kayden Howard",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "652818",
+   "role": "student",
+   "name": "Adam Lee",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "526803",
+   "role": "student",
+   "name": "Olivia Lane",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "369140",
+   "role": "student",
+   "name": "Oliver Krueger",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "639194",
+   "role": "student",
+   "name": "William Schmidt",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "660976",
+   "role": "student",
+   "name": "Evelyn Moore",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "513163",
+   "role": "student",
+   "name": "Violet Powell",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "518514",
+   "role": "student",
+   "name": "Ava Olson",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "335535",
+   "role": "student",
+   "name": "Evan Velasquez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "471659",
+   "role": "student",
+   "name": "Christopher Salazar",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "315991",
+   "role": "student",
+   "name": "Everett Nguyen",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "385868",
+   "role": "student",
+   "name": "Ian Sharma",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "542518",
+   "role": "student",
+   "name": "Sofia Mendoza",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "425596",
+   "role": "student",
+   "name": "Amelia Torres",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "609008",
+   "role": "student",
+   "name": "Noah Nguyen",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "430297",
+   "role": "student",
+   "name": "James Washington",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "305038",
+   "role": "student",
+   "name": "Mia Taylor",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "692278",
+   "role": "student",
+   "name": "Gael Arellano",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "690916",
+   "role": "student",
+   "name": "Melanie Perez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "330991",
+   "role": "student",
+   "name": "Liam Robles",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "537086",
+   "role": "student",
+   "name": "Liam Ortiz",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "508936",
+   "role": "student",
+   "name": "Mason Garcia",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "376695",
+   "role": "student",
+   "name": "Nicholas Garcia",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "355957",
+   "role": "student",
+   "name": "Mia Santos",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "88347",
+   "role": "teacher",
+   "name": "Melanie Allen",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "613240",
+   "role": "student",
+   "name": "Mateo Gonzalez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "80473",
+   "role": "teacher",
+   "name": "Jennifer Nguyen",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "401910",
+   "role": "student",
+   "name": "Leah Choi",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "547940",
+   "role": "student",
+   "name": "Amelia Duncan",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "448743",
+   "role": "student",
+   "name": "Emma Sanchez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "323689",
+   "role": "student",
+   "name": "Samantha Lewis",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "403491",
+   "role": "student",
+   "name": "Camila West",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "572351",
+   "role": "student",
+   "name": "Natalie Pham",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "656743",
+   "role": "student",
+   "name": "Mia Luna",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "406174",
+   "role": "student",
+   "name": "Elijah Ferrell",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "365842",
+   "role": "student",
+   "name": "Liam Torres",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "623455",
+   "role": "student",
+   "name": "Skylar Nelson",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "505386",
+   "role": "student",
+   "name": "Chloe Daniel",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "368862",
+   "role": "student",
+   "name": "Eva Wilson",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "526366",
+   "role": "student",
+   "name": "Olivia Lyons",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "614012",
+   "role": "student",
+   "name": "Mia Gutierrez",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "382833",
+   "role": "student",
+   "name": "Melanie Garcia",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "547345",
+   "role": "student",
+   "name": "Grace Pierce",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "436648",
+   "role": "student",
+   "name": "Joshua Gonzalez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "627903",
+   "role": "student",
+   "name": "Liam Perez",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "470920",
+   "role": "student",
+   "name": "Gabriella Morales",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "511037",
+   "role": "student",
+   "name": "Ximena Rodriguez",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "490327",
+   "role": "student",
+   "name": "Nova Nichols",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "409181",
+   "role": "student",
+   "name": "Emma Olson",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "435935",
+   "role": "student",
+   "name": "Nova Daniel",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "492695",
+   "role": "student",
+   "name": "Diego Torres",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "621262",
+   "role": "student",
+   "name": "Leonardo Garcia",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "424754",
+   "role": "student",
+   "name": "Luna Yu",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "550371",
+   "role": "student",
+   "name": "Joseph Fry",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "370743",
+   "role": "student",
+   "name": "Hannah Brown",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "498243",
+   "role": "student",
+   "name": "James Leach",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "697538",
+   "role": "student",
+   "name": "Piper Perry",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "327331",
+   "role": "student",
+   "name": "Matias Rodriguez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "635641",
+   "role": "student",
+   "name": "Charles Martin",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "535911",
+   "role": "student",
+   "name": "Ava Huang",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "620902",
+   "role": "student",
+   "name": "Ryan Hernandez",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "654442",
+   "role": "student",
+   "name": "Valentina Rivera",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "454603",
+   "role": "student",
+   "name": "Daniel Perry",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  },
+  {
+   "id": "573890",
+   "role": "student",
+   "name": "Charlotte Mora",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "435649",
+   "role": "student",
+   "name": "Emma Chan",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "361607",
+   "role": "student",
+   "name": "Matias Cabrera",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 3
+  },
+  {
+   "id": "336989",
+   "role": "student",
+   "name": "Emiliano Ortiz",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 2
+  },
+  {
+   "id": "518030",
+   "role": "student",
+   "name": "Lucas Garcia",
+   "school": "ES01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 0
+  },
+  {
+   "id": "337099",
+   "role": "student",
+   "name": "Oliver Campbell",
+   "school": "MS01",
+   "apps": [
+    "lantern"
+   ],
+   "batch": 1
+  }
+ ]
+}
