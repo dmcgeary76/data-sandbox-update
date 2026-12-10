@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-10",
+ "title": "Daily drift",
+ "totals": "202 students, 11 teachers, 30 sections, 263 contacts in 129 families",
+ "expected_events": {
+  "sections.updated": 16,
+  "users.created": 6,
+  "users.deleted": 7,
+  "users.updated": 3
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Fernanda Estrada (443574, grade 3, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Jace Bryant (370083, grade 7, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Diego Avila (401071, grade 3, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Ella Davis (433213, grade 7); guardians: Michele Davis, Jessica Davis",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Tuan Huynh (379250, grade Kindergarten); guardians: Jon Huynh, Rowena Huynh",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Yesenia Sandoval updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Nicholas Baker updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Joshua Nichols updated their email",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

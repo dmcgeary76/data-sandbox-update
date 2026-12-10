@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b1956ea6695bf047ddcbf48",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 13,
+  "users.created": 1,
+  "users.deleted": 3,
+  "users.updated": 7
+ },
+ "total": 25,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Liam Robles",
+  "users.updated": "Emma Sanchez",
+  "sections.updated": "Homeroom - Contreras - HR",
+  "users.deleted": "Victoria Jimenez"
+ }
+}
