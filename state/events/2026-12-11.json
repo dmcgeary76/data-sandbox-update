@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b1aa69fd9f2c30eb0360dd0",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 9,
+  "users.created": 6,
+  "users.deleted": 7,
+  "users.updated": 5
+ },
+ "total": 28,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Tuan Huynh",
+  "users.updated": "Nicholas Baker",
+  "sections.updated": "Homeroom - Fernandez - HR",
+  "users.deleted": "Fernanda Estrada"
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "date": "2026-12-11",
+ "title": "Daily drift",
+ "totals": "204 students, 12 teachers, 30 sections, 269 contacts in 131 families",
+ "expected_events": {
+  "sections.updated": 10,
+  "users.created": 9,
+  "users.updated": 3
+ },
+ "changes": [
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Vivian Martinez (542382, grade 6); guardians: Tiffany Martinez",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Julia Ellis (507753, grade 3); guardians: Briana Ellis, Nancy Ellis, Chloe Clark",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_hired",
+   "summary": "Hired Stephanie Anderson (79932) as Social Studies Teacher at MS01, taking over 3 sections",
+   "expected_events": [
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_added",
+   "summary": "Added grandparent Patricia Martin as an emergency contact for the Martin family",
+   "expected_events": [
+    "users.created"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Audrey Olson updated their email",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_added",
+   "summary": "Added grandparent Ashley Lee as an emergency contact for the Lee family",
+   "expected_events": [
+    "users.created"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "West family moved from 7068 Mission Ct to 4602 Brookwood Way, 95401",
+   "expected_events": [
+    "users.updated",
+    "users.updated"
+   ]
+  }
+ ]
+}
