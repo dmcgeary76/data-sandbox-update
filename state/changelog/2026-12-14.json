@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-14",
+ "title": "Daily drift",
+ "totals": "204 students, 11 teachers, 30 sections, 272 contacts in 132 families",
+ "expected_events": {
+  "sections.updated": 10,
+  "users.created": 4,
+  "users.deleted": 2,
+  "users.updated": 2
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Oliver Krueger (369140, grade 3, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Joseph Camacho (573832, grade 6); guardians: Kelli Pierce, Mark Camacho",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_departed",
+   "summary": "Melanie Allen (English Language Arts Teacher, MS01) left; Danielle Snyder covers their sections until the position is filled",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_added",
+   "summary": "Added grandparent Ashley Hendricks as an emergency contact for the Curtis family",
+   "expected_events": [
+    "users.created"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "April Lee updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Matthew Perkins updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

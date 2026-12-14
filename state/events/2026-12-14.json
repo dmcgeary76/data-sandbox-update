@@ -1,0 +1,17 @@
+{
+ "baseline": false,
+ "last_event_id": "6b1bf80796f7ae5c7586071e",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 9,
+  "users.created": 9,
+  "users.updated": 3
+ },
+ "total": 22,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Julia Ellis",
+  "users.updated": "Camila West",
+  "sections.updated": "Homeroom - Fernandez - HR"
+ }
+}

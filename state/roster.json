@@ -1,6 +1,6 @@
 {
  "counters": {
-  "household": 140,
+  "household": 141,
   "intervention:ES01": 2
  },
  "households": {
@@ -1333,7 +1333,7 @@
      "first": "Matthew",
      "id": "C431897",
      "last": "Perkins",
-     "phone": "7075550192",
+     "phone": "5305550125",
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
@@ -2219,7 +2219,7 @@
      "first": "April",
      "id": "C171350",
      "last": "Lee",
-     "phone": "7075550139",
+     "phone": "7075550185",
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
@@ -3255,6 +3255,16 @@
      "phone_type": "Cell",
      "relationship": "Aunt/Uncle",
      "type": "Emergency"
+    },
+    {
+     "email": "ashleyhendricks2@example.net",
+     "first": "Ashley",
+     "id": "C116197",
+     "last": "Hendricks",
+     "phone": "7075550194",
+     "phone_type": "Cell",
+     "relationship": "Grandparent",
+     "type": "Emergency"
     }
    ],
    "home_language": "English",
@@ -4265,10 +4275,42 @@
    "street": "8213 Sycamore Ln",
    "surname": "Ellis",
    "zip": "95403"
+  },
+  "H00141": {
+   "city": "Cedar Valley",
+   "group": "white",
+   "guardians": [
+    {
+     "email": "",
+     "first": "Kelli",
+     "id": "C665570",
+     "last": "Pierce",
+     "phone": "7075550182",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "markcamacho21@example.org",
+     "first": "Mark",
+     "id": "C997869",
+     "last": "Camacho",
+     "phone": "7075550110",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "English",
+   "id": "H00141",
+   "state": "CA",
+   "street": "1196 Sonoma Ln",
+   "surname": "Camacho",
+   "zip": "95404"
   }
  },
- "last_drift_date": "2026-12-11",
- "last_upload_at": "2026-12-11T13:02:27+00:00",
+ "last_drift_date": "2026-12-14",
+ "last_upload_at": "2026-12-14T13:02:19+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4356,7 +4398,6 @@
     "523497",
     "599039",
     "370760",
-    "369140",
     "558182",
     "553639",
     "568152",
@@ -4565,7 +4606,6 @@
     "523497",
     "599039",
     "370760",
-    "369140",
     "558182",
     "553639",
     "568152",
@@ -4714,7 +4754,8 @@
     "566641",
     "463372",
     "305038",
-    "542382"
+    "542382",
+    "573832"
    ],
    "subject": "Arts and music",
    "teacher_id": "81376"
@@ -4816,10 +4857,11 @@
     "635641",
     "337376",
     "609008",
-    "542382"
+    "542382",
+    "573832"
    ],
    "subject": "English/language arts",
-   "teacher_id": "88347"
+   "teacher_id": "81376"
   },
   "MS01-ELA-7": {
    "course_code": "ELA",
@@ -4861,7 +4903,7 @@
     "433213"
    ],
    "subject": "English/language arts",
-   "teacher_id": "88347"
+   "teacher_id": "81376"
   },
   "MS01-ELA-8": {
    "course_code": "ELA",
@@ -4904,7 +4946,7 @@
     "555381"
    ],
    "subject": "English/language arts",
-   "teacher_id": "88347"
+   "teacher_id": "81376"
   },
   "MS01-MATH-6": {
    "course_code": "MATH",
@@ -4946,7 +4988,8 @@
     "635641",
     "337376",
     "609008",
-    "542382"
+    "542382",
+    "573832"
    ],
    "subject": "Math",
    "teacher_id": "79499"
@@ -5164,7 +5207,8 @@
     "635641",
     "337376",
     "609008",
-    "542382"
+    "542382",
+    "573832"
    ],
    "subject": "Science",
    "teacher_id": "82223"
@@ -5294,7 +5338,8 @@
     "635641",
     "337376",
     "609008",
-    "542382"
+    "542382",
+    "573832"
    ],
    "subject": "Social studies",
    "teacher_id": "79932"
@@ -6222,28 +6267,6 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "7915495081"
-  },
-  "369140": {
-   "created_on": "2026-11-18",
-   "dob": "2018-03-29",
-   "ell": "N",
-   "email": "okrueger140@students.cedarvalleyusd.example",
-   "first": "Oliver",
-   "frl": "N",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "3",
-   "hispanic": "N",
-   "household_id": "H00032",
-   "id": "369140",
-   "iep": "N",
-   "last": "Krueger",
-   "middle": "B",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "ES01",
-   "state_id": "2551685404"
   },
   "370743": {
    "created_on": "2026-11-18",
@@ -8621,6 +8644,28 @@
    "school_id": "ES01",
    "state_id": "4899165102"
   },
+  "573832": {
+   "created_on": "2026-12-14",
+   "dob": "2015-06-19",
+   "ell": "N",
+   "email": "jcamacho832@students.cedarvalleyusd.example",
+   "first": "Joseph",
+   "frl": "N",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "6",
+   "hispanic": "N",
+   "household_id": "H00141",
+   "id": "573832",
+   "iep": "Y",
+   "last": "Camacho",
+   "middle": "",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "MS01",
+   "state_id": "5662192798"
+  },
   "573890": {
    "created_on": "2026-11-18",
    "dob": "2020-09-19",
@@ -10008,18 +10053,6 @@
    "school_id": "ES01",
    "state_id": "65123418",
    "title": "Kindergarten Teacher"
-  },
-  "88347": {
-   "created_on": "2026-11-18",
-   "email": "mallen@cedarvalleyusd.example",
-   "first": "Melanie",
-   "id": "88347",
-   "last": "Allen",
-   "middle": "",
-   "role_key": "MS01:subject:ELA",
-   "school_id": "MS01",
-   "state_id": "60533458",
-   "title": "English Language Arts Teacher"
   }
  },
  "used_ids": [
@@ -10188,6 +10221,7 @@
   "568931",
   "571963",
   "572351",
+  "573832",
   "573890",
   "577899",
   "585286",
@@ -10273,6 +10307,7 @@
   "C109609",
   "C111831",
   "C112148",
+  "C116197",
   "C117219",
   "C119298",
   "C134544",
@@ -10443,6 +10478,7 @@
   "C659689",
   "C659890",
   "C661460",
+  "C665570",
   "C667938",
   "C668980",
   "C669906",
@@ -10559,7 +10595,10 @@
   "C987653",
   "C995183",
   "C997095",
+  "C997869",
   "C997906"
  ],
- "vacancies": []
+ "vacancies": [
+  "MS01:subject:ELA"
+ ]
 }
