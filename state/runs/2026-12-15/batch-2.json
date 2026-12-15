@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-15",
+ "batch": 2,
+ "ran_at": "2026-12-15T20:20:20+00:00",
+ "users": 43,
+ "succeeded": 0,
+ "launches": {},
+ "app_syncs": [
+  {
+   "app": "lantern",
+   "ok": false,
+   "detail": "ConnectTimeout: HTTPSConnectionPool(host='lantern.edtecharchitect.com', port=443): Max retries exceeded with url: /api/sync/clever (Caused by ConnectTimeoutError(<HTTPSConnection(host='lantern.edtecharchitect.com', port=443) at 0x77e3c1b82450>, 'Connection to lantern.edtecharchitect.com timed out. (connect timeout=300)'))"
+  }
+ ],
+ "failures": [
+  {
+   "id": "523427",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "490327",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "547345",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "682218",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "677298",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "426976",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "385868",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "513163",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "572351",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "623455",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "661600",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "352681",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "535350",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "80634",
+   "role": "teacher",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/teacher"
+  },
+  {
+   "id": "624777",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "388700",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "547940",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "356776",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "534083",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "435649",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "652818",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "660976",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "454603",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "655791",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "560906",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "361607",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "324582",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "435899",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "526803",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "379250",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "577899",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "335535",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "623709",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "571963",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "549025",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "547590",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "471522",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "608480",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "489700",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "550371",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "619737",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "639194",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  },
+  {
+   "id": "535911",
+   "role": "student",
+   "error": "TimeoutError: Locator.click: Timeout 30000ms exceeded.",
+   "url": "https://clever.com/in/demo-cedar-valley-unified-530a933/student/portal"
+  }
+ ]
+}
