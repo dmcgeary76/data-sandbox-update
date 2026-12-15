@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b1fec5ace4dbccd3797de34",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 9,
+  "users.created": 4,
+  "users.deleted": 2,
+  "users.updated": 4
+ },
+ "total": 20,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Joseph Camacho",
+  "users.updated": "April Lee",
+  "sections.updated": "Homeroom - Fernandez - HR",
+  "users.deleted": "Oliver Krueger"
+ }
+}

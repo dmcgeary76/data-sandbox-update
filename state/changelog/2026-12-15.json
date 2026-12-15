@@ -1,0 +1,104 @@
+{
+ "date": "2026-12-15",
+ "title": "Daily drift",
+ "totals": "205 students, 11 teachers, 30 sections, 276 contacts in 134 families",
+ "expected_events": {
+  "sections.updated": 21,
+  "users.created": 9,
+  "users.deleted": 4,
+  "users.updated": 3
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Jeremiah Nelson (675992, grade 8, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Olivia Gomez (561755, grade 5, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Andres Gonzalez (447054, grade 7); guardians: Ana Gonzalez, Oscar Gonzalez",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Angel Mendoza (432905, grade 7); guardians: Veronica Mendoza, Javier Mendoza",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Abigail Graves (572739, grade 3); guardians: Leslie Graves, Michael Graves",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Cassandra Schmidt updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Mary Miller updated their email",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "elective_switch",
+   "summary": "Daniel Cruz switched from Art to Physical Education",
+   "expected_events": [
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Xinyi Kim: IEP started",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}
