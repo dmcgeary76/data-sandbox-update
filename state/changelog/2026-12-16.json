@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-16",
+ "title": "Daily drift",
+ "totals": "207 students, 11 teachers, 30 sections, 280 contacts in 136 families",
+ "expected_events": {
+  "sections.updated": 11,
+  "users.created": 7,
+  "users.deleted": 1,
+  "users.updated": 3
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Sadie Kim (330911, grade 4, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Olivia Johnson (395529, grade 4); guardians: Anna Potter, Riley Johnson",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_enrolled",
+   "summary": "Enrolled Mia Lee (304331, grade 8), sibling of Elijah",
+   "expected_events": [
+    "users.created",
+    "users.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Mia Rose (620662, grade 5); guardians: Wendy Rose, John Rose",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "David Sanchez updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Alexa Duncan: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

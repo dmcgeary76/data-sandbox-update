@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b213f13e6221012fe3aca85",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 15,
+  "users.created": 9,
+  "users.deleted": 4,
+  "users.updated": 4
+ },
+ "total": 33,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Abigail Graves",
+  "users.updated": "Chelsea Nelson",
+  "sections.updated": "Homeroom - Fernandez - HR",
+  "users.deleted": "Olivia Gomez"
+ }
+}
