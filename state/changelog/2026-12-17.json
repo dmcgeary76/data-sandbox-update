@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-17",
+ "title": "Daily drift",
+ "totals": "207 students, 12 teachers, 30 sections, 285 contacts in 138 families",
+ "expected_events": {
+  "sections.updated": 20,
+  "users.created": 8,
+  "users.deleted": 2,
+  "users.updated": 2
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Emma Santos (605567, grade 7, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Carlos Rodriguez (677298, grade 3, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Hazel Gregory (373046, grade 8); guardians: Heidi Robbins, Brandon Gregory",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: William Patel (500242, grade 7); guardians: Stephanie Black, Barry Patel",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_hired",
+   "summary": "Hired Shannon Morris (83243) as English Language Arts Teacher at MS01, taking over 3 sections",
+   "expected_events": [
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "preferred_name",
+   "summary": "Elizabeth Sanchez now goes by Liz",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_added",
+   "summary": "Added grandparent Karina Moreno as an emergency contact for the Torres family",
+   "expected_events": [
+    "users.created"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Krueger family moved from 5002 Redwood Pl to 2649 Maple Ave, 95404",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}
