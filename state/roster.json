@@ -1,6 +1,6 @@
 {
  "counters": {
-  "household": 148,
+  "household": 150,
   "intervention:ES01": 2
  },
  "households": {
@@ -363,28 +363,6 @@
    "street": "2498 Valley View Ave Apt 17",
    "surname": "Patel",
    "zip": "95401"
-  },
-  "H00011": {
-   "city": "Cedar Valley",
-   "group": "asian",
-   "guardians": [
-    {
-     "email": "minjisharma84@example.com",
-     "first": "Min-ji",
-     "id": "C119298",
-     "last": "Sharma",
-     "phone": "7075550146",
-     "phone_type": "Cell",
-     "relationship": "Parent",
-     "type": "Parent/Guardian"
-    }
-   ],
-   "home_language": "English",
-   "id": "H00011",
-   "state": "CA",
-   "street": "6469 Redwood Way",
-   "surname": "Sharma",
-   "zip": "95404"
   },
   "H00012": {
    "city": "Cedar Valley",
@@ -3017,7 +2995,7 @@
      "first": "Linda",
      "id": "C677332",
      "last": "Hernandez",
-     "phone": "7075550110",
+     "phone": "5305550153",
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
@@ -3752,6 +3730,16 @@
      "id": "C292349",
      "last": "Chavez",
      "phone": "7075550182",
+     "phone_type": "Cell",
+     "relationship": "Grandparent",
+     "type": "Emergency"
+    },
+    {
+     "email": "jessicachavez20@example.net",
+     "first": "Jessica",
+     "id": "C992629",
+     "last": "Chavez",
+     "phone": "9165550150",
      "phone_type": "Cell",
      "relationship": "Grandparent",
      "type": "Emergency"
@@ -4509,10 +4497,74 @@
    "street": "3053 Elm Way",
    "surname": "Patel",
    "zip": "95403"
+  },
+  "H00149": {
+   "city": "Cedar Valley",
+   "group": "hispanic",
+   "guardians": [
+    {
+     "email": "angelicaguzman52@example.net",
+     "first": "Angelica",
+     "id": "C316158",
+     "last": "Guzman",
+     "phone": "7075550144",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "mariaguzman53@example.com",
+     "first": "Maria",
+     "id": "C626364",
+     "last": "Guzman",
+     "phone": "7075550104",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "Spanish",
+   "id": "H00149",
+   "state": "CA",
+   "street": "2172 Del Monte Ct Apt 33",
+   "surname": "Guzman",
+   "zip": "95407"
+  },
+  "H00150": {
+   "city": "Cedar Valley",
+   "group": "hispanic",
+   "guardians": [
+    {
+     "email": "amorales72@example.net",
+     "first": "Ana",
+     "id": "C328487",
+     "last": "Morales",
+     "phone": "7075550115",
+     "phone_type": "Home",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "ramon.morales@example.com",
+     "first": "Ramon",
+     "id": "C308932",
+     "last": "Morales",
+     "phone": "7075550115",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "Spanish",
+   "id": "H00150",
+   "state": "CA",
+   "street": "4027 Walnut Way",
+   "surname": "Morales",
+   "zip": "95404"
   }
  },
- "last_drift_date": "2026-12-17",
- "last_upload_at": "2026-12-17T13:02:20+00:00",
+ "last_drift_date": "2026-12-18",
+ "last_upload_at": "2026-12-18T13:02:24+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4583,7 +4635,7 @@
     "347141"
    ],
    "subject": "Homeroom/advisory",
-   "teacher_id": "80301"
+   "teacher_id": "87054"
   },
   "ES01-HR-3": {
    "course_code": "HR",
@@ -4649,7 +4701,8 @@
     "623178",
     "621262",
     "690916",
-    "395529"
+    "395529",
+    "490685"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "76987"
@@ -4791,7 +4844,7 @@
     "347141"
    ],
    "subject": "Math",
-   "teacher_id": "80301"
+   "teacher_id": "87054"
   },
   "ES01-MATH-3": {
    "course_code": "MATH",
@@ -4857,7 +4910,8 @@
     "623178",
     "621262",
     "690916",
-    "395529"
+    "395529",
+    "490685"
    ],
    "subject": "Math",
    "teacher_id": "76987"
@@ -5005,8 +5059,6 @@
     "547590",
     "435649",
     "472871",
-    "337099",
-    "303440",
     "668176",
     "406174",
     "652889",
@@ -5095,7 +5147,6 @@
     "614012",
     "368862",
     "370743",
-    "667815",
     "321281",
     "535350",
     "679817",
@@ -5106,7 +5157,8 @@
     "433213",
     "447054",
     "432905",
-    "500242"
+    "500242",
+    "471008"
    ],
    "subject": "English/language arts",
    "teacher_id": "83243"
@@ -5125,14 +5177,11 @@
     "409181",
     "388700",
     "547590",
-    "379728",
     "435649",
     "510437",
     "472871",
     "660976",
-    "337099",
     "549025",
-    "303440",
     "668176",
     "568931",
     "413896",
@@ -5229,7 +5278,6 @@
     "614012",
     "368862",
     "370743",
-    "667815",
     "321281",
     "535350",
     "679817",
@@ -5240,7 +5288,8 @@
     "433213",
     "447054",
     "432905",
-    "500242"
+    "500242",
+    "471008"
    ],
    "subject": "Math",
    "teacher_id": "79499"
@@ -5259,14 +5308,11 @@
     "409181",
     "388700",
     "547590",
-    "379728",
     "435649",
     "510437",
     "472871",
     "660976",
-    "337099",
     "549025",
-    "303440",
     "668176",
     "568931",
     "413896",
@@ -5338,13 +5384,13 @@
     "319341",
     "430297",
     "614012",
-    "667815",
     "535350",
     "679817",
     "505386",
     "433213",
     "432905",
-    "366654"
+    "366654",
+    "471008"
    ],
    "subject": "PE and health",
    "teacher_id": "77212"
@@ -5362,7 +5408,6 @@
    "student_ids": [
     "409181",
     "388700",
-    "379728",
     "510437",
     "660976",
     "549025",
@@ -5452,7 +5497,6 @@
     "614012",
     "368862",
     "370743",
-    "667815",
     "321281",
     "535350",
     "679817",
@@ -5463,7 +5507,8 @@
     "433213",
     "447054",
     "432905",
-    "500242"
+    "500242",
+    "471008"
    ],
    "subject": "Science",
    "teacher_id": "82223"
@@ -5482,14 +5527,11 @@
     "409181",
     "388700",
     "547590",
-    "379728",
     "435649",
     "510437",
     "472871",
     "660976",
-    "337099",
     "549025",
-    "303440",
     "668176",
     "568931",
     "413896",
@@ -5586,7 +5628,6 @@
     "614012",
     "368862",
     "370743",
-    "667815",
     "321281",
     "535350",
     "679817",
@@ -5597,7 +5638,8 @@
     "433213",
     "447054",
     "432905",
-    "500242"
+    "500242",
+    "471008"
    ],
    "subject": "Social studies",
    "teacher_id": "79932"
@@ -5616,14 +5658,11 @@
     "409181",
     "388700",
     "547590",
-    "379728",
     "435649",
     "510437",
     "472871",
     "660976",
-    "337099",
     "549025",
-    "303440",
     "668176",
     "568931",
     "413896",
@@ -5692,28 +5731,6 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "9988268705"
-  },
-  "303440": {
-   "created_on": "2026-11-18",
-   "dob": "2013-04-23",
-   "ell": "N",
-   "email": "gbrown440@students.cedarvalleyusd.example",
-   "first": "Gabriel",
-   "frl": "F",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "8",
-   "hispanic": "N",
-   "household_id": "H00027",
-   "id": "303440",
-   "iep": "N",
-   "last": "Brown",
-   "middle": "J",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "8271512089"
   },
   "304331": {
    "created_on": "2026-12-16",
@@ -6132,28 +6149,6 @@
    "s504": "N",
    "school_id": "ES01",
    "state_id": "1535541075"
-  },
-  "337099": {
-   "created_on": "2026-11-18",
-   "dob": "2013-03-07",
-   "ell": "N",
-   "email": "ocampbell099@students.cedarvalleyusd.example",
-   "first": "Oliver",
-   "frl": "N",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "8",
-   "hispanic": "N",
-   "household_id": "H00019",
-   "id": "337099",
-   "iep": "Y",
-   "last": "Campbell",
-   "middle": "Axel",
-   "preferred_first": "",
-   "race": "B",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "2214595463"
   },
   "337376": {
    "created_on": "2026-11-26",
@@ -6639,28 +6634,6 @@
    "school_id": "ES01",
    "state_id": "5444575394"
   },
-  "379728": {
-   "created_on": "2026-11-18",
-   "dob": "2012-11-18",
-   "ell": "N",
-   "email": "asharma728@students.cedarvalleyusd.example",
-   "first": "Aiden",
-   "frl": "R",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "8",
-   "hispanic": "N",
-   "household_id": "H00011",
-   "id": "379728",
-   "iep": "N",
-   "last": "Sharma",
-   "middle": "W",
-   "preferred_first": "",
-   "race": "A",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "4212844254"
-  },
   "380478": {
    "created_on": "2026-11-18",
    "dob": "2013-01-25",
@@ -7019,7 +6992,7 @@
    "ell": "N",
    "email": "eolson181@students.cedarvalleyusd.example",
    "first": "Emma",
-   "frl": "F",
+   "frl": "N",
    "gender": "F",
    "gifted": "N",
    "grade": "8",
@@ -7563,6 +7536,28 @@
    "school_id": "ES01",
    "state_id": "4018107448"
   },
+  "471008": {
+   "created_on": "2026-12-18",
+   "dob": "2014-03-24",
+   "ell": "N",
+   "email": "iguzman008@students.cedarvalleyusd.example",
+   "first": "Isabella",
+   "frl": "N",
+   "gender": "F",
+   "gifted": "N",
+   "grade": "7",
+   "hispanic": "Y",
+   "household_id": "H00149",
+   "id": "471008",
+   "iep": "Y",
+   "last": "Guzman",
+   "middle": "Camila",
+   "preferred_first": "Bella",
+   "race": "W",
+   "s504": "N",
+   "school_id": "MS01",
+   "state_id": "2676979929"
+  },
   "471522": {
    "created_on": "2026-11-18",
    "dob": "2016-02-19",
@@ -7782,6 +7777,28 @@
    "s504": "N",
    "school_id": "ES01",
    "state_id": "8570853133"
+  },
+  "490685": {
+   "created_on": "2026-12-18",
+   "dob": "2016-09-06",
+   "ell": "N",
+   "email": "smorales685@students.cedarvalleyusd.example",
+   "first": "Santiago",
+   "frl": "N",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "4",
+   "hispanic": "Y",
+   "household_id": "H00150",
+   "id": "490685",
+   "iep": "N",
+   "last": "Morales",
+   "middle": "James",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "8123742267"
   },
   "492668": {
    "created_on": "2026-11-18",
@@ -9917,28 +9934,6 @@
    "school_id": "ES01",
    "state_id": "2053015986"
   },
-  "667815": {
-   "created_on": "2026-11-18",
-   "dob": "2013-10-25",
-   "ell": "N",
-   "email": "eschmidt815@students.cedarvalleyusd.example",
-   "first": "Emma",
-   "frl": "F",
-   "gender": "F",
-   "gifted": "N",
-   "grade": "7",
-   "hispanic": "N",
-   "household_id": "H00075",
-   "id": "667815",
-   "iep": "N",
-   "last": "Schmidt",
-   "middle": "",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "9373135958"
-  },
   "668176": {
    "created_on": "2026-11-18",
    "dob": "2011-10-03",
@@ -10265,18 +10260,6 @@
    "state_id": "23489708",
    "title": "Social Studies Teacher"
   },
-  "80301": {
-   "created_on": "2026-11-18",
-   "email": "jane.mcmahon@cedarvalleyusd.example",
-   "first": "Jane",
-   "id": "80301",
-   "last": "Mcmahon",
-   "middle": "A",
-   "role_key": "ES01:homeroom:2",
-   "school_id": "ES01",
-   "state_id": "33960766",
-   "title": "Grade 2 Teacher"
-  },
   "80473": {
    "created_on": "2026-11-18",
    "email": "jennifer.nguyen@cedarvalleyusd.example",
@@ -10454,6 +10437,7 @@
   "468648",
   "468785",
   "470920",
+  "471008",
   "471522",
   "471659",
   "472871",
@@ -10465,6 +10449,7 @@
   "488688",
   "489700",
   "490327",
+  "490685",
   "492668",
   "492695",
   "496203",
@@ -10680,8 +10665,11 @@
   "C300248",
   "C302842",
   "C303142",
+  "C308932",
   "C312130",
+  "C316158",
   "C325442",
+  "C328487",
   "C330248",
   "C335984",
   "C336643",
@@ -10779,6 +10767,7 @@
   "C619441",
   "C620299",
   "C625333",
+  "C626364",
   "C628771",
   "C630283",
   "C643013",
@@ -10911,11 +10900,14 @@
   "C979390",
   "C984655",
   "C987653",
+  "C992629",
   "C993340",
   "C995183",
   "C997095",
   "C997869",
   "C997906"
  ],
- "vacancies": []
+ "vacancies": [
+  "ES01:homeroom:2"
+ ]
 }
