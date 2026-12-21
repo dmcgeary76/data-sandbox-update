@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-21",
+ "title": "Daily drift",
+ "totals": "205 students, 12 teachers, 30 sections, 286 contacts in 138 families",
+ "expected_events": {
+  "sections.updated": 11,
+  "users.created": 2,
+  "users.deleted": 4,
+  "users.updated": 3
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Hannah Brown (370743, grade 7, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "student_enrolled",
+   "summary": "Enrolled Oliver Santos (463857, grade 1), sibling of Haruto, Elizabeth",
+   "expected_events": [
+    "users.created",
+    "users.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_hired",
+   "summary": "Hired Pamela Cox (78062) as Grade 2 Teacher at ES01, taking over 2 sections",
+   "expected_events": [
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Martinez family moved from 7523 Pine Ave to 5463 Oak Ln, 95403",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "elective_switch",
+   "summary": "Elizabeth Sanchez switched from Art to Physical Education",
+   "expected_events": [
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Sarah Schmidt updated their email",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "emergency_contact_removed",
+   "summary": "Removed emergency contact Elizabeth Chavez from the Chavez family",
+   "expected_events": [
+    "users.deleted"
+   ]
+  }
+ ]
+}

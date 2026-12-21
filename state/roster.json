@@ -2156,38 +2156,6 @@
    "surname": "Valencia",
    "zip": "95407"
   },
-  "H00071": {
-   "city": "Cedar Valley",
-   "group": "white",
-   "guardians": [
-    {
-     "email": "karen.brown@example.com",
-     "first": "Karen",
-     "id": "C669906",
-     "last": "Brown",
-     "phone": "7075550167",
-     "phone_type": "Cell",
-     "relationship": "Parent",
-     "type": "Parent/Guardian"
-    },
-    {
-     "email": "william.brown@example.com",
-     "first": "William",
-     "id": "C367527",
-     "last": "Brown",
-     "phone": "9165550103",
-     "phone_type": "Work",
-     "relationship": "Parent",
-     "type": "Parent/Guardian"
-    }
-   ],
-   "home_language": "English",
-   "id": "H00071",
-   "state": "CA",
-   "street": "5184 Valley View Ln",
-   "surname": "Brown",
-   "zip": "95404"
-  },
   "H00072": {
    "city": "Cedar Valley",
    "group": "white",
@@ -2309,7 +2277,7 @@
    "group": "white",
    "guardians": [
     {
-     "email": "sarah.schmidt@example.com",
+     "email": "sarah.schmidt@example.org",
      "first": "Sarah",
      "id": "C905375",
      "last": "Schmidt",
@@ -3725,16 +3693,6 @@
      "type": "Parent/Guardian"
     },
     {
-     "email": "elizabethchavez61@example.com",
-     "first": "Elizabeth",
-     "id": "C292349",
-     "last": "Chavez",
-     "phone": "7075550182",
-     "phone_type": "Cell",
-     "relationship": "Grandparent",
-     "type": "Emergency"
-    },
-    {
      "email": "jessicachavez20@example.net",
      "first": "Jessica",
      "id": "C992629",
@@ -4196,9 +4154,9 @@
    "home_language": "English",
    "id": "H00139",
    "state": "CA",
-   "street": "7523 Pine Ave",
+   "street": "5463 Oak Ln",
    "surname": "Martinez",
-   "zip": "95407"
+   "zip": "95403"
   },
   "H00140": {
    "city": "Cedar Valley",
@@ -4563,8 +4521,8 @@
    "zip": "95404"
   }
  },
- "last_drift_date": "2026-12-18",
- "last_upload_at": "2026-12-18T13:02:24+00:00",
+ "last_drift_date": "2026-12-21",
+ "last_upload_at": "2026-12-21T13:02:26+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4597,7 +4555,8 @@
     "687825",
     "416349",
     "514707",
-    "336989"
+    "336989",
+    "463857"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "80473"
@@ -4635,7 +4594,7 @@
     "347141"
    ],
    "subject": "Homeroom/advisory",
-   "teacher_id": "87054"
+   "teacher_id": "78062"
   },
   "ES01-HR-3": {
    "course_code": "HR",
@@ -4806,7 +4765,8 @@
     "687825",
     "416349",
     "514707",
-    "336989"
+    "336989",
+    "463857"
    ],
    "subject": "Math",
    "teacher_id": "80473"
@@ -4844,7 +4804,7 @@
     "347141"
    ],
    "subject": "Math",
-   "teacher_id": "87054"
+   "teacher_id": "78062"
   },
   "ES01-MATH-3": {
    "course_code": "MATH",
@@ -5035,8 +4995,6 @@
     "496203",
     "497493",
     "368862",
-    "370743",
-    "321281",
     "454249",
     "511037",
     "447054",
@@ -5146,7 +5104,6 @@
     "430297",
     "614012",
     "368862",
-    "370743",
     "321281",
     "535350",
     "679817",
@@ -5277,7 +5234,6 @@
     "430297",
     "614012",
     "368862",
-    "370743",
     "321281",
     "535350",
     "679817",
@@ -5390,7 +5346,8 @@
     "433213",
     "432905",
     "366654",
-    "471008"
+    "471008",
+    "321281"
    ],
    "subject": "PE and health",
    "teacher_id": "77212"
@@ -5496,7 +5453,6 @@
     "430297",
     "614012",
     "368862",
-    "370743",
     "321281",
     "535350",
     "679817",
@@ -5627,7 +5583,6 @@
     "430297",
     "614012",
     "368862",
-    "370743",
     "321281",
     "535350",
     "679817",
@@ -6479,28 +6434,6 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "7915495081"
-  },
-  "370743": {
-   "created_on": "2026-11-18",
-   "dob": "2013-09-14",
-   "ell": "N",
-   "email": "hbrown743@students.cedarvalleyusd.example",
-   "first": "Hannah",
-   "frl": "N",
-   "gender": "F",
-   "gifted": "N",
-   "grade": "7",
-   "hispanic": "N",
-   "household_id": "H00071",
-   "id": "370743",
-   "iep": "N",
-   "last": "Brown",
-   "middle": "",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "2702031710"
   },
   "370760": {
    "created_on": "2026-11-18",
@@ -7491,6 +7424,28 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "4001091403"
+  },
+  "463857": {
+   "created_on": "2026-12-21",
+   "dob": "2019-10-22",
+   "ell": "N",
+   "email": "osantos857@students.cedarvalleyusd.example",
+   "first": "Oliver",
+   "frl": "R",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "1",
+   "hispanic": "N",
+   "household_id": "H00073",
+   "id": "463857",
+   "iep": "N",
+   "last": "Santos",
+   "middle": "",
+   "preferred_first": "",
+   "race": "A",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "2594307570"
   },
   "468648": {
    "created_on": "2026-11-18",
@@ -10236,6 +10191,18 @@
    "state_id": "59306470",
    "title": "Physical Education Teacher"
   },
+  "78062": {
+   "created_on": "2026-12-21",
+   "email": "pamela.cox@cedarvalleyusd.example",
+   "first": "Pamela",
+   "id": "78062",
+   "last": "Cox",
+   "middle": "M",
+   "role_key": "ES01:homeroom:2",
+   "school_id": "ES01",
+   "state_id": "13204003",
+   "title": "Grade 2 Teacher"
+  },
   "79499": {
    "created_on": "2026-11-18",
    "email": "rebecca.paul@cedarvalleyusd.example",
@@ -10434,6 +10401,7 @@
   "454603",
   "457492",
   "463372",
+  "463857",
   "468648",
   "468785",
   "470920",
@@ -10578,6 +10546,7 @@
   "73420",
   "76987",
   "77212",
+  "78062",
   "79499",
   "79932",
   "80301",
@@ -10907,7 +10876,5 @@
   "C997869",
   "C997906"
  ],
- "vacancies": [
-  "ES01:homeroom:2"
- ]
+ "vacancies": []
 }
