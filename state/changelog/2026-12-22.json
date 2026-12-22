@@ -1,0 +1,92 @@
+{
+ "date": "2026-12-22",
+ "title": "Daily drift",
+ "totals": "204 students, 12 teachers, 30 sections, 281 contacts in 136 families",
+ "expected_events": {
+  "sections.updated": 13,
+  "users.created": 4,
+  "users.deleted": 10,
+  "users.updated": 4
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Olivia King (535350, grade 7, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Olivia Johnson (395529, grade 4, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Luna Yu (424754, grade Kindergarten, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "student_enrolled",
+   "summary": "Enrolled Ryan Patel (455862, grade 4), sibling of William",
+   "expected_events": [
+    "users.created",
+    "users.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Avery Vaughn (309959, grade Kindergarten); guardians: Katrina May, David Vaughn",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Sofia Torres: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Rivera family moved from 9432 Vineyard Way to 5198 Willow Cir, 95404",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Sheila Hernandez updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}
