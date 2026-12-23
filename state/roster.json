@@ -1,6 +1,6 @@
 {
  "counters": {
-  "household": 151,
+  "household": 152,
   "intervention:ES01": 2
  },
  "households": {
@@ -1113,6 +1113,16 @@
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
+    },
+    {
+     "email": "rosarivera46@example.com",
+     "first": "Rosa",
+     "id": "C345784",
+     "last": "Rivera",
+     "phone": "7075550131",
+     "phone_type": "Cell",
+     "relationship": "Grandparent",
+     "type": "Emergency"
     }
    ],
    "home_language": "Spanish",
@@ -1375,7 +1385,7 @@
      "first": "Monica",
      "id": "C997095",
      "last": "Robinson",
-     "phone": "9165550114",
+     "phone": "5305550149",
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
@@ -2336,38 +2346,6 @@
    "surname": "Sanchez",
    "zip": "95401"
   },
-  "H00079": {
-   "city": "Cedar Valley",
-   "group": "asian",
-   "guardians": [
-    {
-     "email": "lei.sharma@example.org",
-     "first": "Lei",
-     "id": "C647372",
-     "last": "Sharma",
-     "phone": "9165550176",
-     "phone_type": "Cell",
-     "relationship": "Parent",
-     "type": "Parent/Guardian"
-    },
-    {
-     "email": "kaitlyn.sharma@example.com",
-     "first": "Kaitlyn",
-     "id": "C960103",
-     "last": "Sharma",
-     "phone": "7075550101",
-     "phone_type": "Cell",
-     "relationship": "Parent",
-     "type": "Parent/Guardian"
-    }
-   ],
-   "home_language": "Telugu",
-   "id": "H00079",
-   "state": "CA",
-   "street": "5424 Sonoma Ave",
-   "surname": "Sharma",
-   "zip": "95404"
-  },
   "H00080": {
    "city": "Cedar Valley",
    "group": "hispanic",
@@ -2546,9 +2524,9 @@
    "home_language": "English",
    "id": "H00085",
    "state": "CA",
-   "street": "6005 Sycamore Dr",
+   "street": "2218 Fairview Dr",
    "surname": "Pierce",
-   "zip": "95401"
+   "zip": "95403"
   },
   "H00086": {
    "city": "Cedar Valley",
@@ -4145,7 +4123,7 @@
      "first": "Mark",
      "id": "C997869",
      "last": "Camacho",
-     "phone": "7075550110",
+     "phone": "7075550131",
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
@@ -4445,10 +4423,42 @@
    "street": "1757 Maple Ct",
    "surname": "Vaughn",
    "zip": "95407"
+  },
+  "H00152": {
+   "city": "Cedar Valley",
+   "group": "hispanic",
+   "guardians": [
+    {
+     "email": "manuelgonzalez16@example.com",
+     "first": "Manuel",
+     "id": "C722314",
+     "last": "Gonzalez",
+     "phone": "7075550191",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "jessicagonzalez65@example.org",
+     "first": "Jessica",
+     "id": "C991022",
+     "last": "Gonzalez",
+     "phone": "7075550186",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "English",
+   "id": "H00152",
+   "state": "CA",
+   "street": "6312 Sunset St",
+   "surname": "Gonzalez",
+   "zip": "95404"
   }
  },
- "last_drift_date": "2026-12-22",
- "last_upload_at": "2026-12-22T13:02:25+00:00",
+ "last_drift_date": "2026-12-23",
+ "last_upload_at": "2026-12-23T13:02:26+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4482,7 +4492,8 @@
     "416349",
     "514707",
     "336989",
-    "463857"
+    "463857",
+    "501583"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "80473"
@@ -4645,7 +4656,6 @@
     "623455",
     "577899",
     "429632",
-    "385868",
     "655791",
     "697538",
     "692278",
@@ -4692,7 +4702,8 @@
     "416349",
     "514707",
     "336989",
-    "463857"
+    "463857",
+    "501583"
    ],
    "subject": "Math",
    "teacher_id": "80473"
@@ -4855,7 +4866,6 @@
     "623455",
     "577899",
     "429632",
-    "385868",
     "655791",
     "697538",
     "692278",
@@ -6598,28 +6608,6 @@
    "school_id": "ES01",
    "state_id": "7962962138"
   },
-  "385868": {
-   "created_on": "2026-11-18",
-   "dob": "2020-10-17",
-   "ell": "N",
-   "email": "isharma868@students.cedarvalleyusd.example",
-   "first": "Ian",
-   "frl": "N",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "Kindergarten",
-   "hispanic": "N",
-   "household_id": "H00079",
-   "id": "385868",
-   "iep": "N",
-   "last": "Sharma",
-   "middle": "K",
-   "preferred_first": "",
-   "race": "A",
-   "s504": "N",
-   "school_id": "ES01",
-   "state_id": "7354200074"
-  },
   "388700": {
    "created_on": "2026-11-18",
    "dob": "2013-05-04",
@@ -7851,6 +7839,28 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "1942154004"
+  },
+  "501583": {
+   "created_on": "2026-12-23",
+   "dob": "2020-07-06",
+   "ell": "N",
+   "email": "egonzalez583@students.cedarvalleyusd.example",
+   "first": "Elena",
+   "frl": "F",
+   "gender": "F",
+   "gifted": "Y",
+   "grade": "1",
+   "hispanic": "Y",
+   "household_id": "H00152",
+   "id": "501583",
+   "iep": "N",
+   "last": "Gonzalez",
+   "middle": "Ariana",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "1005449260"
   },
   "501674": {
    "created_on": "2026-11-18",
@@ -10327,6 +10337,7 @@
   "500153",
   "500242",
   "501057",
+  "501583",
   "501674",
   "505386",
   "507753",
@@ -10548,6 +10559,7 @@
   "C338612",
   "C338927",
   "C338937",
+  "C345784",
   "C345826",
   "C351049",
   "C351484",
@@ -10674,6 +10686,7 @@
   "C704394",
   "C711453",
   "C717158",
+  "C722314",
   "C722329",
   "C732164",
   "C732539",
@@ -10772,6 +10785,7 @@
   "C979390",
   "C984655",
   "C987653",
+  "C991022",
   "C992629",
   "C993340",
   "C995183",

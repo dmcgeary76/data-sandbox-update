@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b2a78de17c7b909012f7dbb",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 9,
+  "users.created": 4,
+  "users.deleted": 10,
+  "users.updated": 4
+ },
+ "total": 28,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Ryan Patel",
+  "users.updated": "Emma Rivera",
+  "sections.updated": "Homeroom - Carter - HR",
+  "users.deleted": "Luna Yu"
+ }
+}

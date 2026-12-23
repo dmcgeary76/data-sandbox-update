@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-23",
+ "title": "Daily drift",
+ "totals": "204 students, 12 teachers, 30 sections, 282 contacts in 136 families",
+ "expected_events": {
+  "sections.updated": 4,
+  "users.created": 4,
+  "users.deleted": 3,
+  "users.updated": 4
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Ian Sharma (385868, grade Kindergarten, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Elena Gonzalez (501583, grade 1); guardians: Manuel Gonzalez, Jessica Gonzalez",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_added",
+   "summary": "Added grandparent Rosa Rivera as an emergency contact for the Rivera family",
+   "expected_events": [
+    "users.created"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Monica Robinson updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Pierce family moved from 6005 Sycamore Dr to 2218 Fairview Dr, 95403",
+   "expected_events": [
+    "users.updated",
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Mark Camacho updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}
