@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-24",
+ "title": "Daily drift",
+ "totals": "204 students, 12 teachers, 30 sections, 282 contacts in 136 families",
+ "expected_events": {
+  "sections.updated": 13,
+  "users.created": 5,
+  "users.deleted": 5,
+  "users.updated": 1
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Emma Garcia (492668, grade 5, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Charles Martin (635641, grade 6, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Anh Lin (497828, grade 4), Kaylee Lin (629042, grade 2); guardians: Laura Jung, Daniel Lin",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "elective_switch",
+   "summary": "Liam Perez switched from Art to Physical Education",
+   "expected_events": [
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "guardian_added",
+   "summary": "Added grandparent Richard Ruiz as an emergency contact for the Garcia family",
+   "expected_events": [
+    "users.created"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Chelsea Nelson updated their email",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

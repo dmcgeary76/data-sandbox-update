@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b2bca48583677ec64e1d9a2",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 4,
+  "users.created": 4,
+  "users.deleted": 3,
+  "users.updated": 4
+ },
+ "total": 16,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Elena Gonzalez",
+  "users.updated": "Emma Pierce",
+  "sections.updated": "Homeroom - Nguyen - HR",
+  "users.deleted": "Ian Sharma"
+ }
+}
