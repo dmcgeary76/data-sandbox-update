@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b2d1b4c352b4eb06381039c",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 12,
+  "users.created": 5,
+  "users.deleted": 5,
+  "users.updated": 3
+ },
+ "total": 26,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Anh Lin",
+  "users.updated": "Chelsea Nelson",
+  "sections.updated": "Homeroom - Cox - HR",
+  "users.deleted": "Emma Garcia"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "date": "2026-12-25",
+ "title": "Daily drift",
+ "totals": "202 students, 12 teachers, 30 sections, 280 contacts in 135 families",
+ "expected_events": {
+  "sections.updated": 8,
+  "users.created": 4,
+  "users.deleted": 8,
+  "users.updated": 2
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Elena Gonzalez (501583, grade 1, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Camila Mendoza (325646, grade 1, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Julia Ellis (507753, grade 3, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Abigail Wilson (529033, grade Kindergarten); guardians: Noah Wilson, Lacey Wilson, Angela Wilson",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "James Washington: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Jessica Washington updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}
