@@ -1,6 +1,6 @@
 {
  "counters": {
-  "household": 154,
+  "household": 155,
   "intervention:ES01": 2
  },
  "households": {
@@ -4378,7 +4378,7 @@
    "home_language": "English",
    "id": "H00153",
    "state": "CA",
-   "street": "2685 Sycamore Ave Apt 15",
+   "street": "4409 Elm Ave",
    "surname": "Lin",
    "zip": "95403"
   },
@@ -4423,10 +4423,42 @@
    "street": "2054 Las Palmas Way",
    "surname": "Wilson",
    "zip": "95404"
+  },
+  "H00155": {
+   "city": "Cedar Valley",
+   "group": "white",
+   "guardians": [
+    {
+     "email": "shannon.padilla@example.net",
+     "first": "Shannon",
+     "id": "C835348",
+     "last": "Padilla",
+     "phone": "7075550177",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "robert.gonzalez@example.org",
+     "first": "Robert",
+     "id": "C105985",
+     "last": "Gonzalez",
+     "phone": "9165550103",
+     "phone_type": "Cell",
+     "relationship": "Other",
+     "type": "Emergency"
+    }
+   ],
+   "home_language": "English",
+   "id": "H00155",
+   "state": "CA",
+   "street": "5907 Elm St",
+   "surname": "Padilla",
+   "zip": "95403"
   }
  },
- "last_drift_date": "2026-12-25",
- "last_upload_at": "2026-12-25T13:02:25+00:00",
+ "last_drift_date": "2026-12-28",
+ "last_upload_at": "2026-12-28T13:02:25+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4972,7 +5004,8 @@
     "337376",
     "609008",
     "542382",
-    "573832"
+    "573832",
+    "522189"
    ],
    "subject": "English/language arts",
    "teacher_id": "83243"
@@ -5100,7 +5133,8 @@
     "337376",
     "609008",
     "542382",
-    "573832"
+    "573832",
+    "522189"
    ],
    "subject": "Math",
    "teacher_id": "79499"
@@ -5213,7 +5247,8 @@
     "337376",
     "609008",
     "500153",
-    "627903"
+    "627903",
+    "522189"
    ],
    "subject": "PE and health",
    "teacher_id": "77212"
@@ -5316,7 +5351,8 @@
     "337376",
     "609008",
     "542382",
-    "573832"
+    "573832",
+    "522189"
    ],
    "subject": "Science",
    "teacher_id": "82223"
@@ -5444,7 +5480,8 @@
     "337376",
     "609008",
     "542382",
-    "573832"
+    "573832",
+    "522189"
    ],
    "subject": "Social studies",
    "teacher_id": "79932"
@@ -8043,6 +8080,28 @@
    "school_id": "MS01",
    "state_id": "1114815530"
   },
+  "522189": {
+   "created_on": "2026-12-28",
+   "dob": "2015-02-27",
+   "ell": "N",
+   "email": "kpadilla189@students.cedarvalleyusd.example",
+   "first": "Kayden",
+   "frl": "F",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "6",
+   "hispanic": "N",
+   "household_id": "H00155",
+   "id": "522189",
+   "iep": "N",
+   "last": "Padilla",
+   "middle": "",
+   "preferred_first": "",
+   "race": "W",
+   "s504": "N",
+   "school_id": "MS01",
+   "state_id": "6633517574"
+  },
   "523427": {
    "created_on": "2026-11-18",
    "dob": "2017-07-27",
@@ -9919,7 +9978,7 @@
    "ell": "N",
    "email": "esantos925@students.cedarvalleyusd.example",
    "first": "Elizabeth",
-   "frl": "N",
+   "frl": "F",
    "gender": "F",
    "gifted": "Y",
    "grade": "2",
@@ -10270,6 +10329,7 @@
   "518030",
   "518514",
   "518872",
+  "522189",
   "523427",
   "523497",
   "526366",
@@ -10394,6 +10454,7 @@
   "88431",
   "C100509",
   "C101684",
+  "C105985",
   "C106118",
   "C109609",
   "C111831",
@@ -10650,6 +10711,7 @@
   "C830271",
   "C833563",
   "C833609",
+  "C835348",
   "C836101",
   "C837221",
   "C838799",

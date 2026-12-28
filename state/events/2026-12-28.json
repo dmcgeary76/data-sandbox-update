@@ -1,0 +1,19 @@
+{
+ "baseline": false,
+ "last_event_id": "6b2e6c7a980ccfc3f5dd12cc",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 6,
+  "users.created": 4,
+  "users.deleted": 8,
+  "users.updated": 3
+ },
+ "total": 22,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Abigail Wilson",
+  "users.updated": "Jessica Washington",
+  "sections.updated": "Homeroom - Nguyen - HR",
+  "users.deleted": "Camila Mendoza"
+ }
+}

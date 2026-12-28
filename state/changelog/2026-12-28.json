@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-28",
+ "title": "Daily drift",
+ "totals": "203 students, 12 teachers, 30 sections, 282 contacts in 136 families",
+ "expected_events": {
+  "sections.updated": 5,
+  "users.created": 3,
+  "users.updated": 3
+ },
+ "changes": [
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Kayden Padilla (522189, grade 6); guardians: Shannon Padilla, Robert Gonzalez",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Lin family moved from 2685 Sycamore Ave Apt 15 to 4409 Elm Ave, 95403",
+   "expected_events": [
+    "users.updated",
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Elizabeth Santos: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}
