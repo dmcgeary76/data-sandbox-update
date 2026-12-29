@@ -1,0 +1,17 @@
+{
+ "baseline": false,
+ "last_event_id": "6b3262f81a78c01b4f360f31",
+ "counts": {
+  "districts.updated": 1,
+  "sections.updated": 5,
+  "users.created": 3,
+  "users.updated": 2
+ },
+ "total": 11,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Kayden Padilla",
+  "users.updated": "Anh Lin",
+  "sections.updated": "English Language Arts - Morris - 2"
+ }
+}

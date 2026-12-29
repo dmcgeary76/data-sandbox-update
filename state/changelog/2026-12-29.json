@@ -1,0 +1,67 @@
+{
+ "date": "2026-12-29",
+ "title": "Daily drift",
+ "totals": "203 students, 13 teachers, 31 sections, 285 contacts in 137 families",
+ "expected_events": {
+  "sections.created": 1,
+  "sections.updated": 7,
+  "users.created": 6,
+  "users.deleted": 2,
+  "users.updated": 1
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Nicholas Garcia (376695, grade 6, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Rohan Kang (397136, grade 5); guardians: Maricel Kang, Hiroshi Kang, Andrew Kang",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_hired",
+   "summary": "Hired Michael Martinez (89109) as Reading Intervention Teacher at MS01 with a new Reading Intervention group of 8 grade 7 students",
+   "expected_events": [
+    "users.created",
+    "sections.created"
+   ]
+  },
+  {
+   "kind": "emergency_contact_removed",
+   "summary": "Removed emergency contact Audrey Olson from the Olson family",
+   "expected_events": [
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "guardian_added",
+   "summary": "Added grandparent Alejandra Chavez as an emergency contact for the Chavez family",
+   "expected_events": [
+    "users.created"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Mia Santos: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

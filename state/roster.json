@@ -1,7 +1,8 @@
 {
  "counters": {
-  "household": 155,
-  "intervention:ES01": 2
+  "household": 156,
+  "intervention:ES01": 2,
+  "intervention:MS01": 1
  },
  "households": {
   "H00001": {
@@ -101,16 +102,6 @@
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
-    },
-    {
-     "email": "audrey.olson@example.com",
-     "first": "Audrey",
-     "id": "C797873",
-     "last": "Olson",
-     "phone": "7075550198",
-     "phone_type": "Cell",
-     "relationship": "Grandparent",
-     "type": "Emergency"
     }
    ],
    "home_language": "English",
@@ -2689,6 +2680,16 @@
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
+    },
+    {
+     "email": "alejandra.chavez@example.org",
+     "first": "Alejandra",
+     "id": "C548222",
+     "last": "Chavez",
+     "phone": "9165550159",
+     "phone_type": "Cell",
+     "relationship": "Grandparent",
+     "type": "Emergency"
     }
    ],
    "home_language": "English",
@@ -4455,10 +4456,52 @@
    "street": "5907 Elm St",
    "surname": "Padilla",
    "zip": "95403"
+  },
+  "H00156": {
+   "city": "Cedar Valley",
+   "group": "asian",
+   "guardians": [
+    {
+     "email": "",
+     "first": "Maricel",
+     "id": "C460713",
+     "last": "Kang",
+     "phone": "7075550112",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "hiroshi.kang@example.org",
+     "first": "Hiroshi",
+     "id": "C550566",
+     "last": "Kang",
+     "phone": "7075550179",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "andrew.kang@example.com",
+     "first": "Andrew",
+     "id": "C269533",
+     "last": "Kang",
+     "phone": "7075550184",
+     "phone_type": "Work",
+     "relationship": "Grandparent",
+     "type": "Emergency"
+    }
+   ],
+   "home_language": "Korean",
+   "id": "H00156",
+   "state": "CA",
+   "street": "8907 Redwood Dr",
+   "surname": "Kang",
+   "zip": "95403"
   }
  },
- "last_drift_date": "2026-12-28",
- "last_upload_at": "2026-12-28T13:02:25+00:00",
+ "last_drift_date": "2026-12-29",
+ "last_upload_at": "2026-12-29T13:02:26+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4630,7 +4673,8 @@
     "406931",
     "657534",
     "661600",
-    "620662"
+    "620662",
+    "397136"
    ],
    "subject": "Homeroom/advisory",
    "teacher_id": "80634"
@@ -4839,7 +4883,8 @@
     "406931",
     "657534",
     "661600",
-    "620662"
+    "620662",
+    "397136"
    ],
    "subject": "Math",
    "teacher_id": "80634"
@@ -4897,7 +4942,6 @@
     "638526",
     "654442",
     "501674",
-    "376695",
     "639194",
     "652818",
     "566641",
@@ -4991,7 +5035,6 @@
     "483508",
     "501674",
     "513493",
-    "376695",
     "373111",
     "639194",
     "323689",
@@ -5120,7 +5163,6 @@
     "483508",
     "501674",
     "513493",
-    "376695",
     "373111",
     "639194",
     "323689",
@@ -5311,6 +5353,29 @@
    "subject": "PE and health",
    "teacher_id": "77212"
   },
+  "MS01-RINT1": {
+   "course_code": "RINT",
+   "course_name": "Reading Intervention",
+   "course_number": "MS01-RINT1",
+   "created_on": "2026-12-29",
+   "grade": "7",
+   "id": "MS01-RINT1",
+   "period": "5",
+   "role_key": "MS01:intervention:1",
+   "school_id": "MS01",
+   "student_ids": [
+    "366654",
+    "390045",
+    "471008",
+    "488688",
+    "497493",
+    "500242",
+    "505386",
+    "567752"
+   ],
+   "subject": "Interventions/online learning",
+   "teacher_id": "89109"
+  },
   "MS01-SCI-6": {
    "course_code": "SCI",
    "course_name": "Science",
@@ -5338,7 +5403,6 @@
     "483508",
     "501674",
     "513493",
-    "376695",
     "373111",
     "639194",
     "323689",
@@ -5467,7 +5531,6 @@
     "483508",
     "501674",
     "513493",
-    "376695",
     "373111",
     "639194",
     "323689",
@@ -6172,7 +6235,7 @@
    "ell": "N",
    "email": "msantos957@students.cedarvalleyusd.example",
    "first": "Mia",
-   "frl": "F",
+   "frl": "N",
    "gender": "F",
    "gifted": "N",
    "grade": "6",
@@ -6452,28 +6515,6 @@
    "school_id": "MS01",
    "state_id": "1555689247"
   },
-  "376695": {
-   "created_on": "2026-11-18",
-   "dob": "2015-04-25",
-   "ell": "N",
-   "email": "ngarcia695@students.cedarvalleyusd.example",
-   "first": "Nicholas",
-   "frl": "N",
-   "gender": "M",
-   "gifted": "Y",
-   "grade": "6",
-   "hispanic": "Y",
-   "household_id": "H00057",
-   "id": "376695",
-   "iep": "N",
-   "last": "Garcia",
-   "middle": "Michael",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "MS01",
-   "state_id": "2301880512"
-  },
   "379250": {
    "created_on": "2026-12-10",
    "dob": "2021-03-13",
@@ -6649,6 +6690,28 @@
    "s504": "N",
    "school_id": "MS01",
    "state_id": "1309664418"
+  },
+  "397136": {
+   "created_on": "2026-12-29",
+   "dob": "2016-03-31",
+   "ell": "N",
+   "email": "rkang136@students.cedarvalleyusd.example",
+   "first": "Rohan",
+   "frl": "F",
+   "gender": "M",
+   "gifted": "N",
+   "grade": "5",
+   "hispanic": "N",
+   "household_id": "H00156",
+   "id": "397136",
+   "iep": "N",
+   "last": "Kang",
+   "middle": "Julian",
+   "preferred_first": "",
+   "race": "A",
+   "s504": "N",
+   "school_id": "ES01",
+   "state_id": "3287258661"
   },
   "397460": {
    "created_on": "2026-11-18",
@@ -10183,6 +10246,18 @@
    "school_id": "ES01",
    "state_id": "65123418",
    "title": "Kindergarten Teacher"
+  },
+  "89109": {
+   "created_on": "2026-12-29",
+   "email": "michael.martinez@cedarvalleyusd.example",
+   "first": "Michael",
+   "id": "89109",
+   "last": "Martinez",
+   "middle": "",
+   "role_key": "MS01:intervention:1",
+   "school_id": "MS01",
+   "state_id": "78723110",
+   "title": "Reading Intervention Teacher"
   }
  },
  "used_ids": [
@@ -10251,6 +10326,7 @@
   "390045",
   "395529",
   "396604",
+  "397136",
   "397460",
   "401071",
   "401628",
@@ -10452,6 +10528,7 @@
   "87324",
   "88347",
   "88431",
+  "89109",
   "C100509",
   "C101684",
   "C105985",
@@ -10510,6 +10587,7 @@
   "C260828",
   "C263124",
   "C266704",
+  "C269533",
   "C272181",
   "C273206",
   "C277561",
@@ -10584,6 +10662,7 @@
   "C452398",
   "C456771",
   "C459410",
+  "C460713",
   "C461810",
   "C465977",
   "C467123",
@@ -10609,8 +10688,10 @@
   "C537939",
   "C542305",
   "C544340",
+  "C548222",
   "C549869",
   "C549936",
+  "C550566",
   "C550764",
   "C551385",
   "C560704",
