@@ -1,0 +1,23 @@
+{
+ "baseline": false,
+ "last_event_id": "6b33b35995bf28197855a1e6",
+ "counts": {
+  "courses.created": 1,
+  "districts.updated": 1,
+  "sections.created": 1,
+  "sections.updated": 7,
+  "users.created": 6,
+  "users.deleted": 2,
+  "users.updated": 2
+ },
+ "total": 20,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Rohan Kang",
+  "users.updated": "Arturo Garcia",
+  "courses.created": "Reading Intervention",
+  "sections.created": "Reading Intervention - Martinez - 5",
+  "sections.updated": "Homeroom - Short - HR",
+  "users.deleted": "Nicholas Garcia"
+ }
+}

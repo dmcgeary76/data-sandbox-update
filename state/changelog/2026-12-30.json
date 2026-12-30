@@ -1,0 +1,101 @@
+{
+ "date": "2026-12-30",
+ "title": "Daily drift",
+ "totals": "204 students, 12 teachers, 30 sections, 291 contacts in 139 families",
+ "expected_events": {
+  "sections.deleted": 1,
+  "sections.updated": 16,
+  "users.created": 9,
+  "users.deleted": 3,
+  "users.updated": 4
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew William Chavez (566641, grade 6, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Allison Mendoza (338115, grade 2, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Noah Li (405390, grade 1); guardians: Jasmine Li, John Li, Hui Pham",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_enrolled",
+   "summary": "Enrolled Ella Collins (622780, grade 4), sibling of Charlotte",
+   "expected_events": [
+    "users.created",
+    "users.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Mackenzie Briggs (322027, grade 6); guardians: Donna Briggs, Brandon Briggs, Stephanie Briggs",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_departed",
+   "summary": "Michael Martinez (Reading Intervention Teacher, MS01) left; their intervention section was closed",
+   "expected_events": [
+    "users.deleted",
+    "sections.deleted"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Liam Gonzalez: IEP started",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "preferred_name",
+   "summary": "Daniel Cruz now goes by Danny",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Angel Mendoza: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}
