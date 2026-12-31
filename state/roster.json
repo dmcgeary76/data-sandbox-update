@@ -1,7 +1,7 @@
 {
  "counters": {
-  "household": 158,
-  "intervention:ES01": 2,
+  "household": 159,
+  "intervention:ES01": 3,
   "intervention:MS01": 1
  },
  "households": {
@@ -2219,38 +2219,6 @@
    "surname": "Santos",
    "zip": "95403"
   },
-  "H00074": {
-   "city": "Cedar Valley",
-   "group": "black",
-   "guardians": [
-    {
-     "email": "jyang72@example.com",
-     "first": "John",
-     "id": "C850756",
-     "last": "Yang",
-     "phone": "5305550123",
-     "phone_type": "Cell",
-     "relationship": "Parent",
-     "type": "Parent/Guardian"
-    },
-    {
-     "email": "kristina.young@example.com",
-     "first": "Kristina",
-     "id": "C654461",
-     "last": "Young",
-     "phone": "9165550111",
-     "phone_type": "Cell",
-     "relationship": "Parent",
-     "type": "Parent/Guardian"
-    }
-   ],
-   "home_language": "English",
-   "id": "H00074",
-   "state": "CA",
-   "street": "6241 Sycamore Ct",
-   "surname": "Yang",
-   "zip": "95404"
-  },
   "H00075": {
    "city": "Cedar Valley",
    "group": "white",
@@ -2502,7 +2470,7 @@
      "type": "Parent/Guardian"
     },
     {
-     "email": "kpierce88@example.net",
+     "email": "kaylapierce89@example.com",
      "first": "Kayla",
      "id": "C511581",
      "last": "Pierce",
@@ -2644,7 +2612,7 @@
      "first": "Christopher",
      "id": "C840527",
      "last": "Duncan",
-     "phone": "7075550113",
+     "phone": "5305550127",
      "phone_type": "Home",
      "relationship": "Parent",
      "type": "Parent/Guardian"
@@ -3666,7 +3634,7 @@
      "first": "Lisa",
      "id": "C200892",
      "last": "Medina",
-     "phone": "7075550146",
+     "phone": "7075550134",
      "phone_type": "Cell",
      "relationship": "Parent",
      "type": "Parent/Guardian"
@@ -4582,10 +4550,42 @@
    "street": "865 Vineyard Way",
    "surname": "Briggs",
    "zip": "95403"
+  },
+  "H00159": {
+   "city": "Cedar Valley",
+   "group": "multiracial",
+   "guardians": [
+    {
+     "email": "crystalbowers3@example.org",
+     "first": "Crystal",
+     "id": "C823826",
+     "last": "Bowers",
+     "phone": "7075550120",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    },
+    {
+     "email": "jasonbowers67@example.net",
+     "first": "Jason",
+     "id": "C616829",
+     "last": "Bowers",
+     "phone": "5305550189",
+     "phone_type": "Cell",
+     "relationship": "Parent",
+     "type": "Parent/Guardian"
+    }
+   ],
+   "home_language": "English",
+   "id": "H00159",
+   "state": "CA",
+   "street": "8730 Valley View Cir",
+   "surname": "Bowers",
+   "zip": "95401"
   }
  },
- "last_drift_date": "2026-12-30",
- "last_upload_at": "2026-12-30T13:02:27+00:00",
+ "last_drift_date": "2026-12-31",
+ "last_upload_at": "2026-12-31T13:02:21+00:00",
  "schema_version": 1,
  "sections": {
   "ES01-HR-1": {
@@ -4609,7 +4609,6 @@
     "356776",
     "535911",
     "534083",
-    "529536",
     "585828",
     "542518",
     "547940",
@@ -4679,7 +4678,6 @@
     "568152",
     "473307",
     "335535",
-    "300899",
     "663137",
     "619737",
     "692158",
@@ -4820,7 +4818,6 @@
     "356776",
     "535911",
     "534083",
-    "529536",
     "585828",
     "542518",
     "547940",
@@ -4890,7 +4887,6 @@
     "568152",
     "473307",
     "335535",
-    "300899",
     "663137",
     "619737",
     "692158",
@@ -5010,6 +5006,29 @@
    "subject": "Math",
    "teacher_id": "87054"
   },
+  "ES01-RINT3": {
+   "course_code": "RINT",
+   "course_name": "Reading Intervention",
+   "course_number": "ES01-RINT3",
+   "created_on": "2026-12-31",
+   "grade": "5",
+   "id": "ES01-RINT3",
+   "period": "1",
+   "role_key": "ES01:intervention:3",
+   "school_id": "ES01",
+   "student_ids": [
+    "401628",
+    "401910",
+    "436648",
+    "471522",
+    "526366",
+    "586391",
+    "661600",
+    "669401"
+   ],
+   "subject": "Interventions/online learning",
+   "teacher_id": "75660"
+  },
   "MS01-ART-6": {
    "course_code": "ART",
    "course_name": "Art",
@@ -5089,7 +5108,8 @@
     "435935",
     "537086",
     "433793",
-    "373046"
+    "373046",
+    "684692"
    ],
    "subject": "Arts and music",
    "teacher_id": "81376"
@@ -5217,7 +5237,8 @@
     "433793",
     "555381",
     "304331",
-    "373046"
+    "373046",
+    "684692"
    ],
    "subject": "English/language arts",
    "teacher_id": "83243"
@@ -5345,7 +5366,8 @@
     "433793",
     "555381",
     "304331",
-    "373046"
+    "373046",
+    "684692"
    ],
    "subject": "Math",
    "teacher_id": "79499"
@@ -5562,7 +5584,8 @@
     "433793",
     "555381",
     "304331",
-    "373046"
+    "373046",
+    "684692"
    ],
    "subject": "Science",
    "teacher_id": "82223"
@@ -5690,7 +5713,8 @@
     "433793",
     "555381",
     "304331",
-    "373046"
+    "373046",
+    "684692"
    ],
    "subject": "Social studies",
    "teacher_id": "79932"
@@ -5698,28 +5722,6 @@
  },
  "seed": 20261118,
  "students": {
-  "300899": {
-   "created_on": "2026-11-18",
-   "dob": "2017-02-09",
-   "ell": "N",
-   "email": "lhernandez899@students.cedarvalleyusd.example",
-   "first": "Landon",
-   "frl": "F",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "3",
-   "hispanic": "Y",
-   "household_id": "H00086",
-   "id": "300899",
-   "iep": "N",
-   "last": "Hernandez",
-   "middle": "E",
-   "preferred_first": "",
-   "race": "W",
-   "s504": "N",
-   "school_id": "ES01",
-   "state_id": "7358449491"
-  },
   "303337": {
    "created_on": "2026-11-18",
    "dob": "2012-12-09",
@@ -6694,7 +6696,7 @@
    "ell": "N",
    "email": "erivera700@students.cedarvalleyusd.example",
    "first": "Emma",
-   "frl": "R",
+   "frl": "F",
    "gender": "F",
    "gifted": "N",
    "grade": "8",
@@ -8360,28 +8362,6 @@
    "school_id": "ES01",
    "state_id": "5983425037"
   },
-  "529536": {
-   "created_on": "2026-11-18",
-   "dob": "2019-12-19",
-   "ell": "N",
-   "email": "hyang536@students.cedarvalleyusd.example",
-   "first": "Henry",
-   "frl": "N",
-   "gender": "M",
-   "gifted": "N",
-   "grade": "1",
-   "hispanic": "N",
-   "household_id": "H00074",
-   "id": "529536",
-   "iep": "N",
-   "last": "Yang",
-   "middle": "D",
-   "preferred_first": "",
-   "race": "B",
-   "s504": "N",
-   "school_id": "ES01",
-   "state_id": "4123457149"
-  },
   "534083": {
    "created_on": "2026-11-18",
    "dob": "2020-01-29",
@@ -10032,6 +10012,28 @@
    "school_id": "ES01",
    "state_id": "1930573046"
   },
+  "684692": {
+   "created_on": "2026-12-31",
+   "dob": "2012-11-04",
+   "ell": "N",
+   "email": "mbowers692@students.cedarvalleyusd.example",
+   "first": "Madison",
+   "frl": "F",
+   "gender": "F",
+   "gifted": "N",
+   "grade": "8",
+   "hispanic": "Y",
+   "household_id": "H00159",
+   "id": "684692",
+   "iep": "Y",
+   "last": "Bowers",
+   "middle": "Ava",
+   "preferred_first": "",
+   "race": "M",
+   "s504": "N",
+   "school_id": "MS01",
+   "state_id": "6620273739"
+  },
   "687825": {
    "created_on": "2026-11-18",
    "dob": "2020-01-12",
@@ -10199,6 +10201,18 @@
    "school_id": "ES01",
    "state_id": "91391046",
    "title": "Grade 3 Teacher"
+  },
+  "75660": {
+   "created_on": "2026-12-31",
+   "email": "janice.moody@cedarvalleyusd.example",
+   "first": "Janice",
+   "id": "75660",
+   "last": "Moody",
+   "middle": "A",
+   "role_key": "ES01:intervention:3",
+   "school_id": "ES01",
+   "state_id": "18871883",
+   "title": "Reading Intervention Teacher"
   },
   "76987": {
    "created_on": "2026-11-18",
@@ -10577,6 +10591,7 @@
   "678338",
   "679817",
   "682218",
+  "684692",
   "687825",
   "690916",
   "692158",
@@ -10588,6 +10603,7 @@
   "73079",
   "73371",
   "73420",
+  "75660",
   "76987",
   "77212",
   "78062",
@@ -10792,6 +10808,7 @@
   "C612970",
   "C614760",
   "C616523",
+  "C616829",
   "C617720",
   "C619111",
   "C619441",
@@ -10866,6 +10883,7 @@
   "C813970",
   "C816319",
   "C817495",
+  "C823826",
   "C824392",
   "C825329",
   "C826844",

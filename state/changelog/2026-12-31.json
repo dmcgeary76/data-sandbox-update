@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-31",
+ "title": "Daily drift",
+ "totals": "203 students, 13 teachers, 31 sections, 291 contacts in 139 families",
+ "expected_events": {
+  "sections.created": 1,
+  "sections.updated": 9,
+  "users.created": 4,
+  "users.deleted": 4,
+  "users.updated": 4
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Henry Yang (529536, grade 1, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "users.deleted",
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Landon Hernandez (300899, grade 3, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Madison Bowers (684692, grade 8); guardians: Crystal Bowers, Jason Bowers",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "teacher_hired",
+   "summary": "Hired Janice Moody (75660) as Reading Intervention Teacher at ES01 with a new Reading Intervention group of 8 grade 5 students",
+   "expected_events": [
+    "users.created",
+    "sections.created"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Kayla Pierce updated their email",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Christopher Duncan updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "program_status",
+   "summary": "Emma Rivera: lunch status changed",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "guardian_contact_changed",
+   "summary": "Lisa Medina updated their phone",
+   "expected_events": [
+    "users.updated"
+   ]
+  }
+ ]
+}

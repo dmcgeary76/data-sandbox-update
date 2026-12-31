@@ -1,0 +1,23 @@
+{
+ "baseline": false,
+ "last_event_id": "6b3503a0e08266da8dd50fda",
+ "counts": {
+  "courses.deleted": 1,
+  "districts.updated": 1,
+  "sections.deleted": 1,
+  "sections.updated": 11,
+  "users.created": 9,
+  "users.deleted": 3,
+  "users.updated": 7
+ },
+ "total": 33,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Ella Collins",
+  "users.updated": "John Collins",
+  "sections.updated": "Homeroom - Nguyen - HR",
+  "sections.deleted": "Reading Intervention - Martinez - 5",
+  "courses.deleted": "Reading Intervention",
+  "users.deleted": "Allison Mendoza"
+ }
+}
