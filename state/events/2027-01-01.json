@@ -1,0 +1,23 @@
+{
+ "baseline": false,
+ "last_event_id": "6b365622342f57cd554dad09",
+ "counts": {
+  "courses.created": 1,
+  "districts.updated": 1,
+  "sections.created": 1,
+  "sections.updated": 9,
+  "users.created": 4,
+  "users.deleted": 4,
+  "users.updated": 5
+ },
+ "total": 25,
+ "samples": {
+  "districts.updated": "#DEMO Cedar Valley Unified",
+  "users.created": "Madison Bowers",
+  "users.updated": "Kayla Pierce",
+  "courses.created": "Reading Intervention",
+  "sections.created": "Reading Intervention - Moody - 1",
+  "sections.updated": "Homeroom - Nguyen - HR",
+  "users.deleted": "Landon Hernandez"
+ }
+}

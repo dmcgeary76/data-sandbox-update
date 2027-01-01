@@ -1,0 +1,95 @@
+{
+ "date": "2027-01-01",
+ "title": "Daily drift",
+ "totals": "204 students, 13 teachers, 31 sections, 295 contacts in 141 families",
+ "expected_events": {
+  "sections.updated": 21,
+  "users.created": 8,
+  "users.deleted": 3,
+  "users.updated": 2
+ },
+ "changes": [
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Ethan Gonzalez (454249, grade 7, MS01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_withdrawn",
+   "summary": "Withdrew Piper Perry (697538, grade Kindergarten, ES01)",
+   "expected_events": [
+    "users.deleted",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Liam Huang (543664, grade Kindergarten); guardians: Nicole Huang, John Huang, Anjali Huang",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "student_enrolled",
+   "summary": "Enrolled Leonardo Whitaker (571907, grade 7), sibling of Jack",
+   "expected_events": [
+    "users.created",
+    "users.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "family_enrolled",
+   "summary": "New family enrolled: Jose Herrera (613047, grade 7); guardians: Heather Herrera, Carlos Herrera",
+   "expected_events": [
+    "users.created",
+    "users.created",
+    "users.created",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated",
+    "sections.updated"
+   ]
+  },
+  {
+   "kind": "household_moved",
+   "summary": "Martinez family moved from 7703 Fairview Ln Apt 39 to 6568 Las Palmas Ct, 95403",
+   "expected_events": [
+    "users.updated"
+   ]
+  },
+  {
+   "kind": "emergency_contact_removed",
+   "summary": "Removed emergency contact Salvador Lara from the Perez family",
+   "expected_events": [
+    "users.deleted"
+   ]
+  },
+  {
+   "kind": "elective_switch",
+   "summary": "Emma Olson switched from Physical Education to Art",
+   "expected_events": [
+    "sections.updated",
+    "sections.updated"
+   ]
+  }
+ ]
+}
